@@ -9,21 +9,21 @@ If one exists, please open an issue — we would rather link to it than duplicat
 it.
 
 <!-- AUTOSTATS:BEGIN -->
-**190 venues** · 35 greyhound · 66 harness · 89 thoroughbred · **115 club/body-confirmed** · 835 sourced values (251 direct from a club or controlling body)
+**196 venues** · 36 greyhound · 66 harness · 94 thoroughbred · **122 club/body-confirmed** · 865 sourced values (251 direct from a club or controlling body)
 
 | Measurement | Venues with a value |
 |---|---|
-| Turn radius | 83 (44%) |
-| Circumference | 100 (53%) |
-| Home straight | 47 (25%) |
-| Sprint lane | 49 (26%) |
+| Turn radius | 86 (44%) |
+| Circumference | 107 (55%) |
+| Home straight | 47 (24%) |
+| Sprint lane | 49 (25%) |
 | Surface | 12 (6%) |
-| Camber | 22 (12%) |
+| Camber | 22 (11%) |
 | Distance to first turn | 4 (2%) |
 
-Plus **42 GRV first-split distances** across 13 Victorian greyhound venues, and 114 venues with OpenStreetMap-derived geometry (separately licensed).
+Plus **42 GRV first-split distances** across 13 Victorian greyhound venues, and 120 venues with OpenStreetMap-derived geometry (separately licensed).
 
-_Last rebuilt 2026-11-30._
+_Last rebuilt 2026-12-01._
 <!-- AUTOSTATS:END -->
 
 ## Why this is unusual
