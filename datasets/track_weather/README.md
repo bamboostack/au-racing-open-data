@@ -4,9 +4,9 @@ Daily weather observations keyed to racing venue coordinates: rainfall,
 temperature range, maximum wind and maximum gust.
 
 <!-- AUTOSTATS:BEGIN -->
-**257,652 venue-days** · 102 venues · 2020-01-01 → 2026-11-30 · 7 yearly files
+**257,754 venue-days** · 102 venues · 2020-01-01 → 2026-12-01 · 7 yearly files
 
-_Last rebuilt 2026-12-01._
+_Last rebuilt 2026-12-02._
 <!-- AUTOSTATS:END -->
 
 ## Why keyed to venues
