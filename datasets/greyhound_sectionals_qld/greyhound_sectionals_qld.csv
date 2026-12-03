@@ -812,7 +812,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2025-10-21,q2-parklands,Race 04,NOPE ROPE,8.0,4.07,6.0,4.0,67.8,6.0
 2025-10-21,q2-parklands,Race 04,SERRAI,1.0,3.88,2.0,0.8,69.7,1.0
 2025-10-21,q2-parklands,Race 05,SORRY NAN,6.0,3.79,1.0,3.7,68.6,5.0
-2025-10-21,q2-parklands,Race 07,BRUNSWICK DREAM,1.0,3.91,3.0,0.5,69.3,1.0
 2025-10-21,q2-parklands,Race 07,POLISH ON,5.0,3.92,4.0,2.4,67.1,6.0
 2025-10-21,q2-parklands,Race 08,AKELA LONG SHOT,1.0,4.09,5.0,0.9,69.2,6.0
 2025-10-21,q2-parklands,Race 08,COOL IT,7.0,4.16,7.0,2.2,69.2,7.0
@@ -843,7 +842,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2025-10-21,townsville,Race 12,FREDDY DODGE,6.0,4.11,8.0,2.4,70.0,7.0
 2025-10-21,townsville,Race 12,HARA'S HOLLY,7.0,4.06,6.0,3.2,69.5,6.0
 2025-10-21,townsville,Race 12,PENNY GIRL,4.0,3.87,2.0,1.9,67.3,5.0
-2025-10-22,q1-lakeside,Race 01,ATOMIC BOOM,6.0,4.03,4.0,4.2,66.0,5.0
 2025-10-22,q1-lakeside,Race 01,SERIOUS SWAGGER,7.0,4.18,6.0,4.6,69.2,3.0
 2025-10-22,q1-lakeside,Race 02,GOLDSTAR CARTER,7.0,4.0,7.0,3.4,69.2,6.0
 2025-10-22,q1-lakeside,Race 02,GOLDSTAR MACEY,2.0,3.92,3.0,2.2,70.1,7.0
@@ -3687,7 +3685,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-01-06,townsville,Race 02,SCUD,6.0,3.99,4.0,2.5,71.2,2.0
 2026-01-06,townsville,Race 03,ISINBAYEVA,5.0,4.06,8.0,2.2,68.7,8.0
 2026-01-06,townsville,Race 05,BEN TANGO,1.0,4.11,6.0,1.0,68.4,6.0
-2026-01-06,townsville,Race 06,PHOENIX SILVER,2.0,4.08,6.0,1.1,70.0,4.0
 2026-01-06,townsville,Race 06,SILVER STARLINE,8.0,3.9,2.0,2.7,68.6,7.0
 2026-01-06,townsville,Race 06,TIME PASSAGES,3.0,4.02,4.0,0.9,68.7,6.0
 2026-01-06,townsville,Race 07,EIGHT OLD MATES,7.0,3.97,5.0,3.2,70.3,6.0
@@ -4958,7 +4955,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-02-09,q-straight,Race 01,MY FOX,2.0,4.16,5.0,6.0,71.4,5.0
 2026-02-09,q-straight,Race 02,IT'S ME HI,3.0,4.01,4.0,6.9,71.5,4.0
 2026-02-09,q-straight,Race 02,POLLY'S VIBE,7.0,3.96,1.0,10.0,71.1,6.0
-2026-02-09,q-straight,Race 02,TIP TOP TAMMY,4.0,4.02,5.0,7.9,71.9,2.0
 2026-02-09,q-straight,Race 03,EVEN STEVENS,6.0,3.98,2.0,9.6,71.9,3.0
 2026-02-09,q-straight,Race 03,MAJESTIC ODDS,1.0,4.27,7.0,5.7,69.2,7.0
 2026-02-09,q-straight,Race 03,RAW GOLD,8.0,4.0,4.0,,72.3,4.0
@@ -5804,7 +5800,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-03-04,q1-lakeside,Race 01,BOONIE'S ROSE,1.0,3.98,6.0,1.8,67.9,4.0
 2026-03-04,q1-lakeside,Race 01,SMASH OF GOLD,4.0,3.87,2.0,2.9,66.6,6.0
 2026-03-04,q1-lakeside,Race 02,HARLEY'S PANDORA,2.0,4.03,5.0,2.5,68.2,6.0
-2026-03-04,q1-lakeside,Race 02,POLLY'S FLAME,6.0,3.93,3.0,3.7,68.2,2.0
 2026-03-04,q1-lakeside,Race 03,AKULI BESS,3.0,4.13,8.0,3.1,67.2,7.0
 2026-03-04,q1-lakeside,Race 04,NOW YOU KNOW,5.0,4.16,8.0,3.0,68.6,5.0
 2026-03-04,q1-lakeside,Race 04,SPRING ELI,1.0,4.01,5.0,2.1,67.4,7.0
@@ -6586,7 +6581,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-03-25,q1-lakeside,Race 07,RICOCHET RIPPLE,7.0,3.88,5.0,4.8,67.5,7.0
 2026-03-25,q1-lakeside,Race 09,GALWAY MEG,6.0,4.12,8.0,4.1,64.4,8.0
 2026-03-25,q1-lakeside,Race 09,HARA'S AVERY,1.0,3.87,4.0,1.9,68.0,6.0
-2026-03-25,q1-lakeside,Race 09,LOST DRAGON,3.0,3.85,3.0,2.9,67.9,4.0
 2026-03-25,q1-lakeside,Race 09,RIPPLE LINGER,5.0,3.98,6.0,3.1,69.3,3.0
 2026-03-25,q1-lakeside,Race 10,HAVEN'S JOY,8.0,3.83,2.0,5.2,67.8,5.0
 2026-03-25,q1-lakeside,Race 11,I'M A DANDY,4.0,4.02,8.0,3.1,69.3,5.0
@@ -6672,7 +6666,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-03-27,townsville,Race 08,STORMY ROSE,7.0,4.1,6.0,2.9,69.9,5.0
 2026-03-27,townsville,Race 09,BIG KELCE,2.0,3.95,3.0,1.3,68.1,8.0
 2026-03-27,townsville,Race 09,GIFTED JASPER,1.0,3.99,4.0,0.9,68.0,6.0
-2026-03-27,townsville,Race 09,PANTHER POTTER,8.0,3.91,2.0,3.1,71.1,1.0
 2026-03-27,townsville,Race 09,PRINCESS TOES,5.0,4.01,5.0,2.3,68.2,4.0
 2026-03-27,townsville,Race 10,AUSSIE AUDI,1.0,3.94,3.0,1.1,68.9,2.0
 2026-03-27,townsville,Race 11,APACHE MALT,5.0,4.07,8.0,2.7,67.7,8.0
@@ -6881,7 +6874,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-04-01,q1-lakeside,Race 12,ASTON PISTON,6.0,4.22,8.0,4.0,68.1,8.0
 2026-04-01,q1-lakeside,Race 12,FLAMING COMET,2.0,4.03,5.0,2.7,69.4,6.0
 2026-04-01,q1-lakeside,Race 12,STRONG BOY,8.0,4.0,4.0,5.4,68.3,5.0
-2026-04-02,q1-lakeside,Race 02,BORNEO FLOKI,3.0,3.98,1.0,1.1,70.3,1.0
 2026-04-02,q1-lakeside,Race 02,WAR HUNTER,4.0,4.17,6.0,2.3,67.2,7.0
 2026-04-02,q1-lakeside,Race 03,COME ON JO,7.0,4.05,6.0,2.5,67.8,6.0
 2026-04-02,q1-lakeside,Race 03,GRACE TALKS,1.0,3.96,4.0,0.9,69.0,8.0
@@ -7354,7 +7346,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-04-14,q1-lakeside,Race 07,BYE BYE SWEETIE,2.0,4.14,8.0,1.1,67.1,7.0
 2026-04-14,q1-lakeside,Race 07,GRAPHITE,4.0,4.07,4.0,1.8,66.7,6.0
 2026-04-14,q1-lakeside,Race 07,JUST EMMA,1.0,3.96,1.0,0.7,70.5,1.0
-2026-04-14,q1-lakeside,Race 08,HARA'S MILENA,6.0,4.07,6.0,3.4,72.1,4.0
 2026-04-14,q1-lakeside,Race 08,RED TAPE,3.0,4.14,8.0,2.3,71.4,8.0
 2026-04-14,q1-lakeside,Race 10,SHERIFF,3.0,4.01,4.0,0.8,71.7,6.0
 2026-04-14,q1-lakeside,Race 12,EXTRA VOLTAGE,8.0,3.94,1.0,2.0,72.5,1.0
@@ -7522,7 +7513,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-04-17,townsville,Race 01,BURNT TANGERINE,4.0,4.14,7.0,1.3,68.6,7.0
 2026-04-17,townsville,Race 02,KATY WANTED,5.0,3.97,1.0,2.4,69.6,1.0
 2026-04-17,townsville,Race 02,PHANTOM'S REGRET,6.0,4.12,6.0,2.4,69.1,5.0
-2026-04-17,townsville,Race 04,DAISY RAY,8.0,4.06,6.0,3.9,67.9,3.0
 2026-04-17,townsville,Race 04,INVINCIBLE STEAL,1.0,4.06,5.0,1.0,69.3,5.0
 2026-04-17,townsville,Race 04,NEYTIRI MAGIC,6.0,3.95,1.0,2.4,67.4,6.0
 2026-04-17,townsville,Race 05,HARA'S HARPER,3.0,3.93,2.0,1.1,69.5,1.0
@@ -8151,7 +8141,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-05-01,q1-lakeside,Race 12,UNACCEPTABLE ROB,3.0,4.05,7.0,1.9,70.4,4.0
 2026-05-01,townsville,Race 01,BURNT TANGERINE,7.0,4.27,8.0,2.6,69.6,3.0
 2026-05-01,townsville,Race 02,MELORA,4.0,4.02,7.0,1.5,68.6,5.0
-2026-05-01,townsville,Race 02,PUDDIN' TIME,6.0,3.97,4.0,2.2,68.7,7.0
 2026-05-01,townsville,Race 02,SAFARI DAWN,8.0,4.0,5.0,,69.1,4.0
 2026-05-01,townsville,Race 03,GENGAR WAVE,5.0,3.97,8.0,2.5,69.5,8.0
 2026-05-01,townsville,Race 03,MARJORIE MAUDE,1.0,3.82,1.0,1.2,71.2,6.0
@@ -9001,7 +8990,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-05-22,q1-lakeside,Race 01,VELOCE MASERATI,2.0,3.96,2.0,-0.2,67.3,8.0
 2026-05-22,q1-lakeside,Race 02,CANYA DESTROY,5.0,4.13,6.0,2.1,67.8,5.0
 2026-05-22,q1-lakeside,Race 02,MARRY ME MOLLY,8.0,4.32,8.0,3.9,65.8,8.0
-2026-05-22,q1-lakeside,Race 02,WILDASH MAGIC,3.0,4.1,5.0,1.2,68.1,6.0
 2026-05-22,q1-lakeside,Race 03,CHARLYN,1.0,4.04,4.0,-0.2,67.6,6.0
 2026-05-22,q1-lakeside,Race 03,JANE'S MAGIC,7.0,3.89,1.0,2.8,70.7,1.0
 2026-05-22,q1-lakeside,Race 03,WINKS STAR,3.0,3.93,3.0,1.1,69.7,2.0
@@ -9386,7 +9374,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-05-28,q-straight,Race 01,MISTER RAINMAKER,4.0,4.04,8.0,4.6,69.9,4.0
 2026-05-28,q-straight,Race 02,AVOID THE NOISE,2.0,3.93,2.0,,74.3,1.0
 2026-05-28,q-straight,Race 02,TARCISIA,4.0,3.9,1.0,3.6,71.9,3.0
-2026-05-28,q-straight,Race 03,JADE CLOVER,1.0,4.01,2.0,,73.3,1.0
 2026-05-28,q-straight,Race 03,MIDGET EMERALD,3.0,3.9,1.0,4.4,71.1,3.0
 2026-05-28,q-straight,Race 03,RUNAWAY SKITTLE,7.0,4.12,6.0,5.7,71.3,5.0
 2026-05-28,q-straight,Race 04,PADOVA,1.0,4.13,6.0,2.2,74.5,2.0
@@ -9528,7 +9515,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-05-30,q2-parklands,Race 07,HARA'S NEO,1.0,3.72,1.0,0.4,71.8,5.0
 2026-05-30,q2-parklands,Race 07,LITTLE GRANNY,7.0,3.84,4.0,3.4,69.3,8.0
 2026-05-30,q2-parklands,Race 07,SUMMER MOUSE,8.0,3.77,2.0,4.2,70.8,1.0
-2026-05-30,q2-parklands,Race 08,CRAB POT,6.0,3.91,5.0,3.2,69.1,4.0
 2026-05-30,q2-parklands,Race 08,GUNNING BANDIT,3.0,3.96,8.0,2.1,70.0,1.0
 2026-05-30,q2-parklands,Race 08,HOWDY ELISE,7.0,3.95,7.0,,70.5,8.0
 2026-05-30,q2-parklands,Race 08,KOORINGA TRISH,8.0,3.84,1.0,3.8,70.6,7.0
@@ -9716,7 +9702,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-06-02,townsville,Race 09,AUSSIE AUDI,3.0,4.03,7.0,1.8,70.5,8.0
 2026-06-02,townsville,Race 09,COOL BANANAS,5.0,4.0,4.0,2.4,70.3,1.0
 2026-06-02,townsville,Race 09,EMPTY SKY,1.0,4.02,6.0,0.8,68.8,7.0
-2026-06-02,townsville,Race 09,HOPEFULLY FAST,4.0,3.91,1.0,1.9,71.0,4.0
 2026-06-02,townsville,Race 09,SET OF SISTERS,8.0,3.99,3.0,,71.1,6.0
 2026-06-02,townsville,Race 10,EMGRAND FLASH,5.0,4.01,5.0,2.3,68.7,6.0
 2026-06-02,townsville,Race 10,GEORGE JETSON,4.0,4.06,7.0,2.0,66.2,8.0
@@ -10162,7 +10147,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-06-09,townsville,Race 03,FEDERAL CASH,5.0,3.93,3.0,2.7,71.7,1.0
 2026-06-09,townsville,Race 03,HARA'S HARPER,1.0,3.99,6.0,0.8,70.2,7.0
 2026-06-09,townsville,Race 04,MICK'S BELLE,3.0,3.85,1.0,1.2,69.2,3.0
-2026-06-09,townsville,Race 04,SHE'S SNAPPY,7.0,4.03,6.0,2.3,68.1,4.0
 2026-06-09,townsville,Race 05,DANIEL SPARKLES,8.0,3.91,2.0,,71.2,1.0
 2026-06-09,townsville,Race 05,HE PLAYED ONE,6.0,4.03,6.0,1.8,71.6,5.0
 2026-06-09,townsville,Race 05,MOUSTACHE MICK,1.0,3.98,5.0,0.8,69.6,7.0
@@ -10387,7 +10371,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-06-12,townsville,Race 02,MISS RHONDA,8.0,4.08,7.0,3.8,67.2,6.0
 2026-06-12,townsville,Race 02,SAFARI DAWN,6.0,4.02,5.0,3.4,66.1,7.0
 2026-06-12,townsville,Race 02,UNTAMED CHARM,3.0,3.86,1.0,2.0,69.4,3.0
-2026-06-12,townsville,Race 03,MOONLIT SKIES,1.0,3.94,2.0,0.9,71.3,1.0
 2026-06-12,townsville,Race 03,PATINA,3.0,4.09,7.0,1.4,70.2,3.0
 2026-06-12,townsville,Race 04,BURNT TANGERINE,1.0,4.13,6.0,1.1,68.4,5.0
 2026-06-12,townsville,Race 04,EARLY BIRD,4.0,4.03,5.0,2.0,69.2,6.0
@@ -10603,7 +10586,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-06-16,townsville,Race 04,TAKE AIM,6.0,3.95,4.0,2.2,68.9,5.0
 2026-06-16,townsville,Race 05,BIG EARS REGRET,5.0,4.04,5.0,1.8,68.8,3.0
 2026-06-16,townsville,Race 05,CHARLI'S BEGONIA,3.0,4.08,6.0,1.2,68.0,2.0
-2026-06-16,townsville,Race 05,VALEENA BOY,2.0,4.0,4.0,1.2,66.8,7.0
 2026-06-16,townsville,Race 06,BOGIE FRANK,7.0,3.98,7.0,2.2,69.3,3.0
 2026-06-16,townsville,Race 06,FEDERAL CASH,8.0,3.96,6.0,2.8,69.1,1.0
 2026-06-16,townsville,Race 06,HARA'S HARPER,1.0,3.92,3.0,,68.7,5.0
@@ -11094,7 +11076,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-06-23,townsville,Race 05,NO POWER,6.0,3.92,3.0,2.2,68.4,3.0
 2026-06-23,townsville,Race 05,PANTHER POTTER,4.0,3.81,1.0,1.5,70.1,1.0
 2026-06-23,townsville,Race 05,VALEENA BOY,3.0,3.96,5.0,1.4,69.4,4.0
-2026-06-23,townsville,Race 06,FEDERAL HARRY,2.0,3.99,6.0,0.9,69.8,4.0
 2026-06-23,townsville,Race 06,LEMON SLICE,5.0,3.79,1.0,1.7,67.9,3.0
 2026-06-23,townsville,Race 06,SEE THE FIRE,7.0,3.91,4.0,2.1,68.6,6.0
 2026-06-23,townsville,Race 06,ZIPPING BUBBLES,4.0,4.0,7.0,1.6,66.9,7.0
@@ -11109,7 +11090,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-06-23,townsville,Race 10,CLEO BLAZER,8.0,3.97,4.0,3.4,69.9,5.0
 2026-06-23,townsville,Race 10,FEDERAL ARLO,1.0,4.05,6.0,0.9,69.9,6.0
 2026-06-23,townsville,Race 10,SEVEN ON BASE,2.0,4.08,8.0,1.4,69.3,8.0
-2026-06-23,townsville,Race 11,BASIL FAWLTY,6.0,3.98,5.0,2.6,69.9,5.0
 2026-06-23,townsville,Race 11,SHIAN MIKEY,3.0,3.94,4.0,1.5,71.9,1.0
 2026-06-23,townsville,Race 11,TIGER BAILEY,5.0,3.92,2.0,2.1,70.4,8.0
 2026-06-23,townsville,Race 12,EMGRAND FLASH,1.0,4.03,6.0,0.7,70.1,3.0
@@ -11323,7 +11303,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-06-26,townsville,Race 01,LARIMAR,8.0,4.14,8.0,3.4,66.8,8.0
 2026-06-26,townsville,Race 01,MISS RHONDA,2.0,4.11,7.0,1.0,66.1,7.0
 2026-06-26,townsville,Race 01,PARTY WITH SASS,4.0,3.98,3.0,2.1,67.1,3.0
-2026-06-26,townsville,Race 01,WONG GLASS,1.0,3.84,1.0,1.2,70.6,1.0
 2026-06-26,townsville,Race 02,BABY BIG BUZZ,1.0,4.06,3.0,1.5,69.6,2.0
 2026-06-26,townsville,Race 02,BURNT TANGERINE,8.0,4.11,4.0,3.5,68.9,6.0
 2026-06-26,townsville,Race 02,FEDERAL NOODLE,3.0,4.24,7.0,1.7,67.5,5.0
@@ -11501,7 +11480,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-06-29,q-straight,Race 05,SON OF MINYA,1.0,3.92,4.0,,71.4,4.0
 2026-06-29,q-straight,Race 05,TURBO TORQUE,3.0,3.89,1.0,,72.0,1.0
 2026-06-29,q-straight,Race 07,KING'S SHADOW,8.0,3.93,2.0,10.1,73.6,1.0
-2026-06-29,q-straight,Race 07,MIZUKI FLASH,4.0,3.96,4.0,8.3,72.3,5.0
 2026-06-29,q-straight,Race 08,BELLVIEW ACES,3.0,3.82,1.0,8.5,71.6,2.0
 2026-06-29,q-straight,Race 08,BOGIE BECKER,4.0,3.95,3.0,8.1,70.7,6.0
 2026-06-29,q-straight,Race 08,OUTLAW TORQUE,5.0,3.89,2.0,9.5,72.8,1.0
@@ -11548,7 +11526,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-06-30,q1-lakeside,Race 08,LIVING LEGEND,2.0,4.02,5.0,0.1,73.0,5.0
 2026-06-30,q1-lakeside,Race 09,KACHINA RIPPLE,4.0,4.11,6.0,1.1,71.5,8.0
 2026-06-30,q1-lakeside,Race 09,REDMAN JOHNNY,7.0,4.08,5.0,3.0,71.7,4.0
-2026-06-30,q1-lakeside,Race 09,TUSKEN WARRIOR,2.0,3.92,1.0,1.4,73.7,1.0
 2026-06-30,q1-lakeside,Race 09,ULTIMATE ETHICS,5.0,4.19,8.0,1.5,71.5,5.0
 2026-06-30,q1-lakeside,Race 10,ABODE'S TRILOGY,5.0,3.94,2.0,1.0,72.5,4.0
 2026-06-30,q1-lakeside,Race 10,EQUITY,8.0,3.96,4.0,2.5,71.9,6.0
@@ -11684,7 +11661,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-07-02,q1-lakeside,Race 04,INFRA TERRA,1.0,3.97,4.0,-1.7,71.9,4.0
 2026-07-02,q1-lakeside,Race 04,WINGS OF FURY,2.0,3.99,6.0,-0.2,70.8,6.0
 2026-07-02,q2-parklands,Race 01,BLUE ROCKET SHIP,8.0,3.9,5.0,4.7,70.0,1.0
-2026-07-02,q2-parklands,Race 01,DARK EMPRESS,7.0,3.87,1.0,3.8,66.1,6.0
 2026-07-02,q2-parklands,Race 01,HURDLER,4.0,3.89,4.0,2.1,66.3,7.0
 2026-07-02,q2-parklands,Race 02,ARCHER THIRTEEN,2.0,3.94,4.0,,69.0,5.0
 2026-07-02,q2-parklands,Race 02,EVANDER,4.0,3.98,5.0,1.8,67.1,6.0
@@ -12242,18 +12218,13 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-07-10,townsville,Race 02,PARTY WITH SASS,3.0,4.01,4.0,1.5,68.4,7.0
 2026-07-10,townsville,Race 04,BELLA BLOSSOM,7.0,4.17,8.0,2.8,70.2,5.0
 2026-07-10,townsville,Race 04,INVINCIBLE STEAL,1.0,3.98,4.0,1.1,68.6,7.0
-2026-07-10,townsville,Race 04,MISS EMMA MAY,4.0,3.92,1.0,2.1,70.3,3.0
 2026-07-10,townsville,Race 05,MELORA,2.0,3.99,4.0,1.5,68.4,5.0
 2026-07-10,townsville,Race 05,MUPPET CENTRAL,3.0,4.08,7.0,1.9,67.9,4.0
 2026-07-10,townsville,Race 05,PARTY DON'T STOP,8.0,4.03,6.0,3.7,70.4,1.0
 2026-07-10,townsville,Race 05,SECRET WARRIOR,7.0,4.22,8.0,3.3,68.4,7.0
-2026-07-10,townsville,Race 05,TAU CETI,1.0,3.93,2.0,1.1,70.4,2.0
 2026-07-10,townsville,Race 06,ASTON ATKINS,4.0,4.02,6.0,2.1,66.0,7.0
 2026-07-10,townsville,Race 06,EMPTY SKY,8.0,4.03,7.0,3.0,65.7,6.0
-2026-07-10,townsville,Race 06,HARA'S SUZUKI,3.0,3.96,3.0,1.7,69.0,1.0
-2026-07-10,townsville,Race 08,COMPLEX THINKING,5.0,3.94,1.0,2.1,67.5,6.0
 2026-07-10,townsville,Race 08,MONTEBELLO,7.0,3.96,2.0,2.6,67.8,2.0
-2026-07-10,townsville,Race 08,SUNSET BOY,8.0,3.98,3.0,3.1,70.5,1.0
 2026-07-10,townsville,Race 09,BOOM SMACKING,6.0,4.1,7.0,2.5,69.0,2.0
 2026-07-10,townsville,Race 09,KING AND I,4.0,3.92,1.0,2.1,70.6,1.0
 2026-07-10,townsville,Race 09,SEVEN ON BASE,5.0,4.04,6.0,2.0,68.0,7.0
@@ -12425,7 +12396,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-07-14,q1-lakeside,Race 01,STEVE DUTTON,3.0,4.08,7.0,-0.5,72.9,1.0
 2026-07-14,q1-lakeside,Race 02,CODE RED,3.0,3.92,1.0,0.1,74.6,1.0
 2026-07-14,q1-lakeside,Race 02,OLIVER BAT,2.0,4.16,7.0,-0.6,70.7,6.0
-2026-07-14,q1-lakeside,Race 02,SQUIRREL THIEF,7.0,4.03,3.0,1.8,69.8,4.0
 2026-07-14,q1-lakeside,Race 02,VELOCE MASERATI,1.0,4.01,2.0,-1.5,71.8,8.0
 2026-07-14,q1-lakeside,Race 03,KOALA CLAWS,5.0,3.8,1.0,3.7,68.6,2.0
 2026-07-14,q1-lakeside,Race 03,MOROBE MISCHIEF,3.0,3.92,5.0,2.9,67.9,4.0
@@ -12455,7 +12425,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-07-14,q1-lakeside,Race 08,HURDLER,6.0,4.01,5.0,2.8,72.0,5.0
 2026-07-14,q1-lakeside,Race 08,SON OF RUPEE,2.0,3.94,3.0,-1.0,70.6,7.0
 2026-07-14,q1-lakeside,Race 09,CASHED UP HAVEN,4.0,3.9,3.0,1.3,71.2,6.0
-2026-07-14,q1-lakeside,Race 09,HARA'S JACKSON,5.0,3.97,5.0,1.0,73.6,7.0
 2026-07-14,q1-lakeside,Race 09,JACK'S DOUBLED,8.0,3.94,4.0,2.6,74.1,1.0
 2026-07-14,q1-lakeside,Race 09,ULTIMATE ETHICS,7.0,3.97,6.0,1.9,72.4,4.0
 2026-07-14,q1-lakeside,Race 10,FOXTON LOCH,8.0,4.11,7.0,4.6,71.2,7.0
@@ -12513,7 +12482,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-07-14,townsville,Race 10,MOONSHINE MAGIC,1.0,3.93,3.0,,71.0,3.0
 2026-07-14,townsville,Race 11,FUEL THE FIRE,8.0,4.02,6.0,3.2,67.6,8.0
 2026-07-14,townsville,Race 11,RINGWALD,1.0,3.9,3.0,0.9,70.0,6.0
-2026-07-14,townsville,Race 12,FARMOR AGAIN,4.0,3.86,1.0,1.6,72.3,2.0
 2026-07-14,townsville,Race 12,FEDERAL HARRY,3.0,3.91,4.0,,71.3,3.0
 2026-07-14,townsville,Race 12,HARA'S REX,8.0,4.06,8.0,4.3,70.2,5.0
 2026-07-14,townsville,Race 12,SHIAN MIKEY,1.0,3.93,5.0,,71.0,4.0
@@ -12746,7 +12714,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-07-17,townsville,Race 08,SUNSET BOY,6.0,3.98,7.0,2.1,69.4,7.0
 2026-07-17,townsville,Race 09,BIG PAPA PARTY,7.0,4.02,5.0,3.0,69.2,6.0
 2026-07-17,townsville,Race 09,COMPLEX THINKING,2.0,3.84,1.0,1.3,70.6,2.0
-2026-07-17,townsville,Race 09,SIMPLY REIGN,3.0,4.1,8.0,1.3,69.5,7.0
 2026-07-17,townsville,Race 10,DIFFERENT HERE,3.0,3.94,2.0,,71.3,1.0
 2026-07-17,townsville,Race 10,HIPPY,7.0,4.04,5.0,3.4,70.0,7.0
 2026-07-17,townsville,Race 10,MENDOCINO,2.0,3.95,3.0,1.4,67.9,4.0
@@ -12858,7 +12825,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-07-19,rockhampton,Race 07,FLICKIN' FIFTIES,1.0,3.9,5.0,0.6,66.7,8.0
 2026-07-19,rockhampton,Race 07,SLICK RAM,5.0,3.86,3.0,2.4,68.3,5.0
 2026-07-19,rockhampton,Race 07,VELOCITY KIRRILY,2.0,3.72,1.0,1.6,68.7,1.0
-2026-07-19,rockhampton,Race 08,DREAM QUEEN,2.0,3.91,7.0,1.3,69.1,4.0
 2026-07-19,rockhampton,Race 08,KOOLBOO KID,1.0,3.85,5.0,1.1,69.3,3.0
 2026-07-19,rockhampton,Race 08,QUITE DIVINE,4.0,3.82,4.0,2.0,67.7,7.0
 2026-07-19,rockhampton,Race 08,SEEK TO FLY,7.0,3.92,8.0,3.3,66.4,8.0
@@ -12987,7 +12953,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-07-21,townsville,Race 06,TOTAL FRANKY,8.0,3.97,6.0,2.4,70.2,5.0
 2026-07-21,townsville,Race 07,GIDGEE BUG,2.0,4.03,6.0,1.7,72.1,3.0
 2026-07-21,townsville,Race 07,HOLLY MAGIC,6.0,3.88,2.0,3.0,71.7,1.0
-2026-07-21,townsville,Race 07,TEX GUNN,5.0,3.95,4.0,2.2,71.8,2.0
 2026-07-21,townsville,Race 08,BRIDGE UP BABY,7.0,3.93,3.0,3.6,69.5,8.0
 2026-07-21,townsville,Race 08,HARA'S SUZUKI,6.0,3.96,5.0,2.8,68.4,7.0
 2026-07-21,townsville,Race 08,PEPPIMENARTI,5.0,3.88,1.0,2.2,72.6,1.0
@@ -12999,14 +12964,12 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-07-21,townsville,Race 09,ORDINARY,6.0,3.94,1.0,2.2,68.3,4.0
 2026-07-21,townsville,Race 09,RINGWALD,5.0,3.95,4.0,2.1,67.3,3.0
 2026-07-21,townsville,Race 10,BEEP,7.0,3.96,2.0,2.4,70.7,3.0
-2026-07-21,townsville,Race 10,FURIOUS PHANTOM,3.0,3.97,3.0,,69.2,4.0
 2026-07-21,townsville,Race 10,SEE THE FIRE,5.0,4.02,5.0,2.0,67.2,7.0
 2026-07-21,townsville,Race 10,SHIAN MIKEY,6.0,3.95,1.0,2.3,66.7,1.0
 2026-07-21,townsville,Race 11,FEDERAL ARLO,5.0,4.09,6.0,2.0,69.8,5.0
 2026-07-21,townsville,Race 11,RECKLESS RUBY,3.0,3.96,3.0,1.7,70.9,4.0
 2026-07-21,townsville,Race 12,BASIL FAWLTY,7.0,4.05,5.0,3.1,69.0,5.0
 2026-07-21,townsville,Race 12,DIFFERENT HERE,8.0,3.96,3.0,3.4,70.2,2.0
-2026-07-21,townsville,Race 12,THUNDERLASH,1.0,4.05,4.0,1.8,69.5,7.0
 2026-07-21,townsville,Race 12,WEATHER REPORT,5.0,4.18,8.0,2.4,70.3,4.0
 2026-07-22,q1-lakeside,Race 01,ATOMIC BOOM,7.0,3.94,3.0,4.6,68.4,3.0
 2026-07-22,q1-lakeside,Race 01,MIDNIGHT FLYER,4.0,3.94,4.0,3.5,64.7,8.0
@@ -13070,7 +13033,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-07-22,rockhampton,Race 02,TOO MANY WORDS,4.0,3.93,4.0,1.8,69.3,6.0
 2026-07-22,rockhampton,Race 03,SPEAKEASY,2.0,4.09,6.0,1.8,68.3,3.0
 2026-07-22,rockhampton,Race 03,VELOCITY ROWENA,1.0,4.0,4.0,1.2,68.6,4.0
-2026-07-22,rockhampton,Race 04,CANYA WOW ME,1.0,3.77,2.0,1.1,66.9,3.0
 2026-07-22,rockhampton,Race 05,CAROL RAIN,1.0,3.68,1.0,1.4,70.9,1.0
 2026-07-22,rockhampton,Race 05,DREAM DESIGN,5.0,3.81,3.0,2.2,70.0,4.0
 2026-07-22,rockhampton,Race 05,GEORGE ALEXIS,4.0,3.9,6.0,1.5,70.5,3.0
@@ -13235,7 +13197,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-07-24,townsville,Race 05,PARTY DON'T STOP,5.0,3.97,4.0,1.9,69.2,2.0
 2026-07-24,townsville,Race 05,WADDA MOOLI,8.0,3.96,3.0,2.7,70.2,1.0
 2026-07-24,townsville,Race 05,ZIPPING BUBBLES,3.0,3.92,2.0,1.1,68.2,3.0
-2026-07-24,townsville,Race 06,BLACK FALCON,4.0,3.98,4.0,2.1,69.9,5.0
 2026-07-24,townsville,Race 06,HIPPY,7.0,4.1,6.0,2.9,70.4,7.0
 2026-07-24,townsville,Race 07,ANOTHER BEAUTY,2.0,3.97,3.0,1.2,68.2,5.0
 2026-07-24,townsville,Race 07,ASTON ATKINS,8.0,3.99,5.0,3.4,69.5,6.0
@@ -13539,9 +13500,7 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-07-28,townsville,Race 07,TOTAL FRANKY,4.0,4.06,6.0,1.3,69.6,7.0
 2026-07-28,townsville,Race 07,WEATHER REPORT,1.0,4.11,8.0,0.6,68.6,8.0
 2026-07-28,townsville,Race 08,MAISIE MOO MOO,3.0,3.98,6.0,,68.7,6.0
-2026-07-28,townsville,Race 08,PACKHAM ROSE,8.0,3.79,1.0,3.0,72.5,2.0
 2026-07-28,townsville,Race 08,PEPPIMENARTI,6.0,3.91,4.0,2.3,69.7,3.0
-2026-07-28,townsville,Race 08,STARRY RAYMAR,7.0,3.9,3.0,2.9,71.2,1.0
 2026-07-28,townsville,Race 09,BRIDGE UP BABY,4.0,3.89,2.0,2.0,68.8,4.0
 2026-07-28,townsville,Race 09,CHARLI'S BEGONIA,8.0,4.04,7.0,4.4,68.8,3.0
 2026-07-28,townsville,Race 09,ETERNAL WINTER,5.0,3.96,5.0,2.4,69.4,5.0
@@ -13553,7 +13512,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-07-28,townsville,Race 10,ORDINARY,2.0,3.83,1.0,1.1,70.6,3.0
 2026-07-28,townsville,Race 10,VALEENA BOY,1.0,3.98,3.0,1.0,70.9,2.0
 2026-07-28,townsville,Race 11,KING AND I,8.0,3.98,4.0,3.3,71.7,4.0
-2026-07-28,townsville,Race 11,LOCATED,2.0,3.9,2.0,1.4,71.6,1.0
 2026-07-28,townsville,Race 11,POPULAR MONSTER,7.0,4.1,8.0,3.0,69.3,5.0
 2026-07-28,townsville,Race 11,SEE THE FIRE,1.0,4.02,6.0,,69.6,6.0
 2026-07-28,townsville,Race 12,BASIL FAWLTY,3.0,3.92,3.0,,70.9,2.0
@@ -13562,7 +13520,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-07-28,townsville,Race 12,LEYTON,6.0,3.94,4.0,2.6,69.6,8.0
 2026-07-29,q1-lakeside,Race 01,BACKFLIP BOY,6.0,3.94,3.0,3.5,66.7,2.0
 2026-07-29,q1-lakeside,Race 01,GOLDSTAR WILLOW,3.0,3.8,1.0,2.3,69.8,5.0
-2026-07-29,q1-lakeside,Race 01,GRAND THUMPER,5.0,3.93,2.0,2.9,67.0,1.0
 2026-07-29,q1-lakeside,Race 02,ATOMIC BOOM,7.0,3.86,2.0,3.6,66.9,6.0
 2026-07-29,q1-lakeside,Race 02,GASP GORGEOUS,2.0,4.13,8.0,2.1,68.9,7.0
 2026-07-29,q1-lakeside,Race 02,GOLDSTAR CARTER,4.0,4.03,6.0,2.8,67.8,5.0
@@ -13585,7 +13542,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-07-29,q1-lakeside,Race 06,GEORGIA HEAT,7.0,3.92,8.0,4.8,66.2,7.0
 2026-07-29,q1-lakeside,Race 06,MAJESTIC ONE,6.0,3.82,2.0,3.9,67.1,5.0
 2026-07-29,q1-lakeside,Race 06,RANNOCH,2.0,3.83,3.0,2.0,64.4,8.0
-2026-07-29,q1-lakeside,Race 06,SWIFT CANNON,8.0,3.92,7.0,5.5,68.3,4.0
 2026-07-29,q1-lakeside,Race 07,EXPELLED,3.0,3.82,3.0,3.2,69.4,1.0
 2026-07-29,q1-lakeside,Race 07,FLYING JILLIBY,1.0,3.86,4.0,1.9,69.6,3.0
 2026-07-29,q1-lakeside,Race 07,LADY DREAMER,2.0,3.77,1.0,2.4,68.8,2.0
@@ -13811,8 +13767,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-07-31,townsville,Race 07,BASIL FAWLTY,2.0,4.11,8.0,1.7,68.2,8.0
 2026-07-31,townsville,Race 07,BUG ME MORE,7.0,4.0,7.0,3.6,68.9,5.0
 2026-07-31,townsville,Race 07,MICK'S BELLE,5.0,3.96,4.0,2.6,69.5,7.0
-2026-07-31,townsville,Race 07,NEED A TOW,3.0,3.93,3.0,1.6,69.6,1.0
-2026-07-31,townsville,Race 07,PICKIN' PIXIES,6.0,3.93,2.0,3.0,69.6,2.0
 2026-07-31,townsville,Race 08,CHEAP REALITY,1.0,3.97,3.0,1.1,70.1,3.0
 2026-07-31,townsville,Race 08,FEDERAL HARRY,7.0,4.05,5.0,2.9,69.7,6.0
 2026-07-31,townsville,Race 08,MIZUKI HEART,8.0,3.99,4.0,3.4,69.6,5.0
@@ -13833,7 +13787,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-07-31,townsville,Race 11,LEYTON,7.0,4.0,4.0,3.0,68.3,3.0
 2026-07-31,townsville,Race 11,RECKLESS RUBY,8.0,4.02,7.0,,69.2,6.0
 2026-07-31,townsville,Race 12,ANOTHER BEAUTY,2.0,4.1,8.0,1.4,67.9,8.0
-2026-07-31,townsville,Race 12,OKLAHOMA,8.0,3.98,2.0,3.2,68.8,6.0
 2026-07-31,townsville,Race 12,OPTIONAL,1.0,4.07,7.0,0.8,67.8,7.0
 2026-07-31,townsville,Race 12,SAND EXPRESS,7.0,4.01,3.0,3.0,68.6,4.0
 2026-07-31,townsville,Race 12,SIMPLY REIGN,6.0,4.07,6.0,3.3,70.0,1.0
@@ -14110,7 +14063,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-08-04,townsville,Race 01,FEDERAL NOODLE,6.0,4.26,8.0,3.5,66.2,8.0
 2026-08-04,townsville,Race 01,LORNA MILLY,7.0,4.22,6.0,4.0,66.2,6.0
 2026-08-04,townsville,Race 01,MALI'S ANGEL,2.0,4.16,4.0,2.1,65.2,7.0
-2026-08-04,townsville,Race 01,MALI'S CHILLI,5.0,4.24,7.0,2.7,68.0,5.0
 2026-08-04,townsville,Race 02,DEMISTER,8.0,4.07,4.0,4.0,69.2,5.0
 2026-08-04,townsville,Race 02,HARRY'S COFFEE,4.0,4.12,7.0,2.5,67.6,6.0
 2026-08-04,townsville,Race 02,LITTLER,1.0,4.08,5.0,1.1,65.0,8.0
@@ -14121,7 +14073,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-08-04,townsville,Race 03,PACKHAM ROSE,3.0,3.88,2.0,1.5,70.2,2.0
 2026-08-04,townsville,Race 03,PEPPIMENARTI,1.0,3.96,3.0,1.0,69.6,1.0
 2026-08-04,townsville,Race 03,RACCOON ROGER,2.0,4.02,5.0,1.5,69.5,4.0
-2026-08-04,townsville,Race 04,BARNSLEY,7.0,3.99,4.0,2.5,67.2,4.0
 2026-08-04,townsville,Race 04,CAWBOURNE SLICK,6.0,3.91,2.0,2.1,67.9,6.0
 2026-08-04,townsville,Race 04,SKY BY NIGHT,3.0,4.04,5.0,1.5,69.0,5.0
 2026-08-04,townsville,Race 04,WEATHER REPORT,8.0,4.09,6.0,2.4,69.4,1.0
@@ -14130,7 +14081,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-08-04,townsville,Race 05,FEDERAL BLUE BOY,3.0,3.96,3.0,1.6,68.6,5.0
 2026-08-04,townsville,Race 05,JACKKNIFED,7.0,3.99,4.0,2.1,69.8,4.0
 2026-08-04,townsville,Race 05,SLIM NIKITA,2.0,3.96,2.0,1.2,69.5,2.0
-2026-08-04,townsville,Race 05,TAKEOVER TARGET,8.0,3.94,1.0,,70.6,1.0
 2026-08-04,townsville,Race 06,GOLDEN ENVY,4.0,4.0,4.0,,69.8,5.0
 2026-08-04,townsville,Race 06,GUS THE GREAT,6.0,4.15,8.0,1.9,68.9,2.0
 2026-08-04,townsville,Race 06,KASEY'S WAY,8.0,3.93,3.0,2.7,70.1,4.0
@@ -14144,7 +14094,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-08-04,townsville,Race 08,BULLEMOR BANNER,6.0,3.87,2.0,2.1,68.6,5.0
 2026-08-04,townsville,Race 08,CHEAP REALITY,5.0,4.02,7.0,2.1,70.0,7.0
 2026-08-04,townsville,Race 08,HARA'S HASTY,1.0,3.93,5.0,0.8,69.9,2.0
-2026-08-04,townsville,Race 08,HONEY BUNNY,4.0,4.15,8.0,1.7,66.7,6.0
 2026-08-04,townsville,Race 08,PARTY DON'T STOP,7.0,3.92,4.0,2.3,67.7,4.0
 2026-08-04,townsville,Race 08,PICKIN' PIXIES,8.0,3.9,3.0,2.9,70.6,3.0
 2026-08-04,townsville,Race 08,WADDA MOOLI,3.0,3.99,6.0,,68.2,8.0
@@ -14368,7 +14317,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-08-06,q2-parklands,Race 10,BIG EASY AL,1.0,3.8,1.0,0.7,71.2,1.0
 2026-08-06,q2-parklands,Race 10,BORN TO RACE,8.0,3.86,2.0,3.5,70.1,5.0
 2026-08-06,q2-parklands,Race 10,MUSTANG HAYZE,2.0,3.93,4.0,0.6,68.8,2.0
-2026-08-06,q2-parklands,Race 10,SHE'S SAINTLY,4.0,3.9,3.0,1.0,68.9,4.0
 2026-08-06,q2-parklands,Race 10,WEBLEC JEWEL,7.0,3.96,5.0,3.3,68.9,6.0
 2026-08-06,q2-parklands,Race 10,ZEPHYR,6.0,3.99,6.0,2.0,68.5,3.0
 2026-08-06,q2-parklands,Race 11,HARA'S LOKI,5.0,3.99,6.0,1.6,69.4,2.0
@@ -14444,7 +14392,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-08-07,townsville,Race 01,LORNA MILLY,5.0,4.2,8.0,2.9,66.7,7.0
 2026-08-07,townsville,Race 01,PARTY WITH SASS,4.0,4.06,7.0,2.4,66.3,5.0
 2026-08-07,townsville,Race 01,SAFARI DAWN,8.0,4.05,5.0,,68.1,4.0
-2026-08-07,townsville,Race 02,BODHI BUZZ,7.0,3.93,1.0,3.2,68.7,3.0
 2026-08-07,townsville,Race 02,ELECTRA SHADOW,3.0,3.98,3.0,2.1,65.7,8.0
 2026-08-07,townsville,Race 02,HARA'S BERRY,1.0,3.98,4.0,1.0,67.8,5.0
 2026-08-07,townsville,Race 02,MALI'S CHILLI,4.0,4.14,8.0,2.5,67.6,7.0
@@ -14475,7 +14422,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-08-07,townsville,Race 09,MOUSTACHE MICK,2.0,4.05,6.0,1.3,65.0,6.0
 2026-08-07,townsville,Race 09,TWEED DREAM,4.0,3.91,1.0,1.8,75.7,1.0
 2026-08-07,townsville,Race 10,FEDERAL ARLO,7.0,3.94,1.0,3.2,68.8,3.0
-2026-08-07,townsville,Race 10,HIGH GEAR MARIA,6.0,3.94,2.0,2.3,68.5,5.0
 2026-08-07,townsville,Race 10,MONTEBELLO,4.0,4.03,4.0,1.8,69.1,7.0
 2026-08-07,townsville,Race 10,PINK CAR,1.0,4.04,5.0,1.1,72.3,4.0
 2026-08-07,townsville,Race 10,SEVEN ON BASE,2.0,4.07,6.0,,67.4,6.0
@@ -14694,7 +14640,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-08-11,q1-lakeside,Race 06,ON THE WHISPER,8.0,3.98,4.0,3.3,72.8,6.0
 2026-08-11,q1-lakeside,Race 07,HARA'S JOFFERY,6.0,3.89,1.0,2.7,69.7,8.0
 2026-08-11,q1-lakeside,Race 07,HOLD AND SPIN,7.0,4.07,8.0,3.1,68.9,3.0
-2026-08-11,q1-lakeside,Race 07,LAKODA JILL,8.0,4.05,7.0,3.5,67.1,5.0
 2026-08-11,q1-lakeside,Race 07,MY NAMES JEFF,3.0,4.04,6.0,1.1,66.7,7.0
 2026-08-11,q1-lakeside,Race 07,TOO SNEAKY,4.0,3.91,2.0,1.8,69.2,1.0
 2026-08-11,q1-lakeside,Race 08,BIG GRIN,5.0,4.03,6.0,0.8,72.2,5.0
@@ -14750,7 +14695,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-08-11,townsville,Race 06,LEYTON,7.0,3.93,4.0,,69.1,4.0
 2026-08-11,townsville,Race 06,WADDA MOOLI,8.0,3.92,3.0,,69.3,3.0
 2026-08-11,townsville,Race 07,COMPLEX THINKING,3.0,3.77,1.0,1.3,68.3,6.0
-2026-08-11,townsville,Race 07,FEDERAL ROCKET,6.0,3.93,3.0,,69.1,3.0
 2026-08-11,townsville,Race 07,HONEY BUNNY,2.0,3.89,2.0,1.0,70.4,2.0
 2026-08-11,townsville,Race 07,LOCHINVAR DUDE,7.0,4.04,7.0,2.7,70.8,1.0
 2026-08-11,townsville,Race 07,NAVABI,8.0,3.97,5.0,,68.5,7.0
@@ -14762,7 +14706,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-08-11,townsville,Race 08,PICKIN' PIXIES,6.0,3.88,2.0,2.2,68.8,7.0
 2026-08-11,townsville,Race 08,STARRY RAYMAR,8.0,3.94,4.0,2.6,69.3,1.0
 2026-08-11,townsville,Race 09,FARMOR BACARDI,6.0,3.83,1.0,,69.5,3.0
-2026-08-11,townsville,Race 09,FARMOR JACUZZIS,8.0,3.89,4.0,,68.5,4.0
 2026-08-11,townsville,Race 09,GEORGE ALEXIS,1.0,4.05,8.0,0.9,70.7,2.0
 2026-08-11,townsville,Race 09,HOLLY MAGIC,3.0,3.84,2.0,1.6,66.5,7.0
 2026-08-11,townsville,Race 09,PEPPIMENARTI,4.0,3.87,3.0,2.0,66.0,8.0
@@ -14883,7 +14826,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-08-13,q-straight,Race 01,SLEEK DESIGN,8.0,4.14,7.0,6.7,70.3,8.0
 2026-08-13,q-straight,Race 01,TICKLE DRAGON,2.0,3.91,1.0,4.4,71.9,3.0
 2026-08-13,q-straight,Race 02,ALL BARK,2.0,3.96,6.0,4.1,68.8,8.0
-2026-08-13,q-straight,Race 02,QUICK FIFTY,4.0,3.97,7.0,4.8,71.1,4.0
 2026-08-13,q-straight,Race 02,SHADOW WORK,8.0,3.96,5.0,6.9,68.4,7.0
 2026-08-13,q-straight,Race 02,WHIZZ BANG,6.0,4.0,8.0,6.2,70.6,5.0
 2026-08-13,q-straight,Race 03,BOMBASTIC LOLA,3.0,4.0,5.0,4.3,71.8,5.0
@@ -15000,10 +14942,8 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-08-14,q1-lakeside,Race 01,AUTUMN LEE,4.0,4.1,7.0,1.2,66.8,6.0
 2026-08-14,q1-lakeside,Race 01,GOLDSTAR NIKO,6.0,4.08,6.0,2.9,67.1,8.0
 2026-08-14,q1-lakeside,Race 01,MAYWYN OBAMA,7.0,4.0,4.0,3.2,66.6,7.0
-2026-08-14,q1-lakeside,Race 01,MIDNIGHT MONICA,8.0,3.99,2.0,3.7,67.6,2.0
 2026-08-14,q1-lakeside,Race 01,PETITE ROUGE,1.0,3.97,1.0,-0.6,70.9,1.0
 2026-08-14,q1-lakeside,Race 02,CHARBONNET,8.0,4.07,6.0,4.1,67.3,4.0
-2026-08-14,q1-lakeside,Race 02,COME ON CRITTER,4.0,3.96,2.0,1.0,69.1,3.0
 2026-08-14,q1-lakeside,Race 02,ELUSIVE SUZIE,2.0,4.11,8.0,0.3,69.2,1.0
 2026-08-14,q1-lakeside,Race 02,GUS BUS,7.0,4.0,3.0,2.8,69.3,2.0
 2026-08-14,q1-lakeside,Race 02,OLIVER MY WAY,3.0,4.0,4.0,-0.4,67.6,5.0
@@ -15114,7 +15054,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-08-14,townsville,Race 09,EMMY PANAMA,6.0,4.15,5.0,,67.2,5.0
 2026-08-14,townsville,Race 09,ETERNAL WINTER,8.0,4.16,6.0,,67.1,6.0
 2026-08-14,townsville,Race 09,MENDOCINO,2.0,4.02,1.0,1.9,67.3,4.0
-2026-08-14,townsville,Race 09,WHITNEY GIRL,3.0,4.17,7.0,2.0,71.4,1.0
 2026-08-15,q1-lakeside,Race 01,JIMMY JAMS,7.0,4.03,7.0,2.1,71.5,7.0
 2026-08-15,q1-lakeside,Race 01,ON WHEELS,3.0,4.0,6.0,0.9,70.6,4.0
 2026-08-15,q1-lakeside,Race 01,OUR GIRL STELLA,6.0,4.09,8.0,1.8,70.8,3.0
@@ -15422,7 +15361,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-08-18,townsville,Race 03,RACCOON RUSTY,8.0,3.95,3.0,,68.2,2.0
 2026-08-18,townsville,Race 03,SHERYL,4.0,4.02,7.0,,67.1,7.0
 2026-08-18,townsville,Race 03,STORMY NEO,2.0,4.17,8.0,1.1,64.3,8.0
-2026-08-18,townsville,Race 04,BE UNITED,7.0,3.93,2.0,2.4,65.5,6.0
 2026-08-18,townsville,Race 04,CANYA HELLFIRE,8.0,3.97,4.0,2.6,65.7,4.0
 2026-08-18,townsville,Race 04,CAWBOURNE SLICK,3.0,4.01,5.0,1.3,65.8,7.0
 2026-08-18,townsville,Race 04,FEDERAL CASH,5.0,3.94,3.0,1.7,68.4,2.0
@@ -15809,7 +15747,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-08-21,townsville,Race 09,SIMULATION,8.0,3.94,2.0,,69.1,4.0
 2026-08-21,townsville,Race 09,TRY TO RELAX,1.0,3.99,6.0,0.9,69.2,3.0
 2026-08-21,townsville,Race 10,FEDERAL ROCKET,2.0,4.05,5.0,1.6,68.4,4.0
-2026-08-21,townsville,Race 10,HARPER SPILLER,6.0,3.97,3.0,,70.2,2.0
 2026-08-21,townsville,Race 10,MIZUKI STARLINE,8.0,4.17,8.0,3.0,72.3,6.0
 2026-08-21,townsville,Race 10,NO MORE BEER,5.0,4.02,4.0,2.6,71.2,1.0
 2026-08-21,townsville,Race 10,SALLY SAID,7.0,3.95,2.0,3.3,68.5,5.0
@@ -15817,7 +15754,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-08-21,townsville,Race 10,SUNSET BOY,1.0,3.92,1.0,1.0,71.1,3.0
 2026-08-21,townsville,Race 10,SWANKY FRANKY,3.0,4.12,6.0,,67.8,7.0
 2026-08-21,townsville,Race 11,BASIL FAWLTY,6.0,4.09,6.0,,67.6,5.0
-2026-08-21,townsville,Race 11,BLUE MOON PARTY,5.0,4.09,5.0,2.7,68.8,3.0
 2026-08-21,townsville,Race 11,BRIDGE UP BABY,3.0,4.13,8.0,2.1,67.8,7.0
 2026-08-21,townsville,Race 11,FEDERAL ARLO,4.0,4.02,3.0,2.5,68.8,6.0
 2026-08-21,townsville,Race 11,HARMS BEST,8.0,4.12,7.0,,67.2,8.0
@@ -15969,7 +15905,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-08-23,rockhampton,Race 08,FAST FREDDY,6.0,3.79,3.0,2.2,69.2,4.0
 2026-08-23,rockhampton,Race 08,MISS SENORITA,8.0,3.76,2.0,2.8,68.2,7.0
 2026-08-23,rockhampton,Race 08,NEXT BLACK JACK,7.0,3.83,6.0,2.8,68.2,6.0
-2026-08-23,rockhampton,Race 08,REGAL WOLF,2.0,3.82,4.0,1.4,70.3,5.0
 2026-08-24,q-straight,Race 01,ALL BARK,3.0,3.93,1.0,9.3,70.4,4.0
 2026-08-24,q-straight,Race 01,GOLDSTAR ABI,8.0,4.08,6.0,11.2,69.9,8.0
 2026-08-24,q-straight,Race 01,GOLDSTAR RHEA,2.0,4.09,7.0,8.3,70.4,7.0
@@ -16075,7 +16010,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-08-25,q1-lakeside,Race 06,MAYWYN'S QUEEN,5.0,4.08,5.0,2.1,69.3,4.0
 2026-08-25,q1-lakeside,Race 06,NANASE,2.0,4.05,4.0,0.5,68.2,5.0
 2026-08-25,q1-lakeside,Race 06,PETITE ROUGE,8.0,3.94,1.0,2.8,69.4,1.0
-2026-08-25,q1-lakeside,Race 06,SPRING FABLE,3.0,3.97,2.0,1.4,68.5,3.0
 2026-08-25,q1-lakeside,Race 06,UNRECOVERABLE,7.0,4.05,3.0,2.5,69.6,2.0
 2026-08-25,q1-lakeside,Race 07,BIG GRIN,2.0,3.98,1.0,0.9,71.7,2.0
 2026-08-25,q1-lakeside,Race 07,CYCLONE SASKIA,5.0,4.03,3.0,1.6,71.5,8.0
@@ -16142,14 +16076,12 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-08-25,townsville,Race 07,HUNTER'S BOY,7.0,3.94,4.0,2.3,72.5,7.0
 2026-08-25,townsville,Race 07,MAISIE MOO MOO,4.0,4.04,8.0,1.9,69.6,8.0
 2026-08-25,townsville,Race 07,MIZUKI HEART,2.0,3.87,2.0,1.2,68.8,3.0
-2026-08-25,townsville,Race 07,SHE'S SPIRITED,1.0,3.93,3.0,0.8,68.7,5.0
 2026-08-25,townsville,Race 07,SLIM NIKITA,5.0,3.99,7.0,1.5,68.9,2.0
 2026-08-25,townsville,Race 07,STARRY RAYMAR,6.0,3.97,6.0,,68.8,6.0
 2026-08-25,townsville,Race 07,TAKEOVER TARGET,8.0,3.87,1.0,,70.7,1.0
 2026-08-25,townsville,Race 08,CANYA ATOMIC,4.0,3.9,3.0,,69.6,3.0
 2026-08-25,townsville,Race 08,EMGRAND DRIVE,8.0,3.86,1.0,,70.4,2.0
 2026-08-25,townsville,Race 08,GOLDEN ENVY,3.0,3.91,4.0,,69.3,4.0
-2026-08-25,townsville,Race 08,LUCKY FIREBALL,6.0,3.97,7.0,,68.3,7.0
 2026-08-25,townsville,Race 08,ONE LAST BEER,7.0,3.88,2.0,3.2,73.2,1.0
 2026-08-25,townsville,Race 08,PEPPIMENARTI,1.0,3.92,5.0,0.7,67.5,5.0
 2026-08-25,townsville,Race 09,BEEP,7.0,4.14,8.0,2.9,72.5,6.0
@@ -16413,7 +16345,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-08-28,q1-lakeside,Race 01,HOLD MY GLASSES,2.0,4.11,7.0,1.5,69.3,4.0
 2026-08-28,q1-lakeside,Race 01,OLIVER MY WAY,4.0,4.09,6.0,0.8,67.1,7.0
 2026-08-28,q1-lakeside,Race 01,OLIVIA SAID NO,3.0,4.04,3.0,0.8,69.0,2.0
-2026-08-28,q1-lakeside,Race 01,SHOULD YOU,6.0,4.09,5.0,2.9,69.2,5.0
 2026-08-28,q1-lakeside,Race 01,SPRING LE BRON,1.0,4.12,8.0,0.7,68.0,6.0
 2026-08-28,q1-lakeside,Race 02,AIN'T WRITE BACK,1.0,4.12,6.0,0.4,69.5,3.0
 2026-08-28,q1-lakeside,Race 02,BIONIC HOPE,4.0,3.98,4.0,1.2,69.3,2.0
@@ -16745,7 +16676,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-09-01,q1-lakeside,Race 04,GOLDSTAR SHAUN,5.0,4.1,6.0,2.6,68.1,4.0
 2026-09-01,q1-lakeside,Race 04,GRAND THUMPER,6.0,4.11,7.0,3.1,67.4,5.0
 2026-09-01,q1-lakeside,Race 04,LAKODA JILL,4.0,4.04,4.0,2.7,65.7,8.0
-2026-09-01,q1-lakeside,Race 04,LAKODA MILEY,2.0,4.03,2.0,1.7,67.7,7.0
 2026-09-01,q1-lakeside,Race 04,ORIGINALITY,7.0,3.99,1.0,3.7,69.5,1.0
 2026-09-01,q1-lakeside,Race 05,ATOMIC BOOM,8.0,3.98,1.0,4.0,71.1,2.0
 2026-09-01,q1-lakeside,Race 05,BEETLE BOO,6.0,4.08,4.0,3.1,68.4,5.0
@@ -16815,7 +16745,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-09-01,townsville,Race 04,PEPPIMENARTI,7.0,4.06,7.0,2.8,73.9,4.0
 2026-09-01,townsville,Race 04,TEX GUNN,1.0,3.94,4.0,0.7,71.5,1.0
 2026-09-01,townsville,Race 05,FARMOR BACARDI,7.0,3.89,3.0,2.6,71.8,2.0
-2026-09-01,townsville,Race 05,HE'S PEEKING,3.0,3.83,1.0,1.6,68.5,5.0
 2026-09-01,townsville,Race 05,KASEY'S WAY,4.0,3.96,5.0,2.0,69.1,6.0
 2026-09-01,townsville,Race 05,KING AND I,1.0,4.0,7.0,0.8,71.9,3.0
 2026-09-01,townsville,Race 05,ONE LAST BEER,2.0,3.84,2.0,1.0,72.2,1.0
@@ -16825,7 +16754,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-09-01,townsville,Race 06,HOLLY MAGIC,4.0,4.08,8.0,2.0,70.5,8.0
 2026-09-01,townsville,Race 06,LUCKY FIREBALL,2.0,3.93,2.0,1.2,69.3,4.0
 2026-09-01,townsville,Race 06,RINGWALD,3.0,4.03,6.0,,67.8,6.0
-2026-09-01,townsville,Race 06,WHITE CAR,8.0,3.94,3.0,,69.3,2.0
 2026-09-01,townsville,Race 07,ASCEND KALMIA,2.0,3.95,5.0,1.5,69.3,7.0
 2026-09-01,townsville,Race 07,COLONEL'S RANGER,1.0,3.95,4.0,0.9,70.7,2.0
 2026-09-01,townsville,Race 07,EMGRAND DRIVE,6.0,3.87,2.0,,71.4,3.0
@@ -16842,7 +16770,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-09-01,townsville,Race 09,COTTON BALL BUZZ,4.0,4.38,8.0,1.8,69.1,6.0
 2026-09-01,townsville,Race 09,DONE BY NOON,2.0,3.95,2.0,1.4,68.3,4.0
 2026-09-01,townsville,Race 09,GO GEM GO,5.0,3.84,1.0,2.2,70.3,1.0
-2026-09-01,townsville,Race 09,HARA'S BLUEY,7.0,4.01,5.0,2.9,69.7,5.0
 2026-09-01,townsville,Race 09,MENDOCINO,1.0,4.0,4.0,1.0,66.1,7.0
 2026-09-01,townsville,Race 09,SAND EXPRESS,8.0,3.98,3.0,,69.6,2.0
 2026-09-01,townsville,Race 09,TWEED DREAM,6.0,4.12,7.0,,67.3,8.0
@@ -16918,7 +16845,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-09-02,q1-lakeside,Race 09,JACK'S THING,2.0,3.91,3.0,2.7,68.1,5.0
 2026-09-02,q1-lakeside,Race 09,NEON DRIFT,1.0,3.86,2.0,1.9,70.2,1.0
 2026-09-02,q1-lakeside,Race 10,FEDERAL JOEY,4.0,3.92,4.0,3.0,68.7,5.0
-2026-09-02,q1-lakeside,Race 10,GRANDMA LINA,5.0,3.98,5.0,4.6,69.0,7.0
 2026-09-02,q1-lakeside,Race 10,NOAKI UNO,7.0,3.81,1.0,4.9,71.1,1.0
 2026-09-02,q1-lakeside,Race 10,PAW LYNETTE,3.0,4.06,7.0,3.0,69.1,6.0
 2026-09-02,q1-lakeside,Race 10,ROCKATANSKY,1.0,3.99,6.0,2.4,71.0,2.0
@@ -16929,7 +16855,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-09-02,q1-lakeside,Race 12,LUCKY PENNY,7.0,3.91,6.0,4.3,68.9,6.0
 2026-09-02,q1-lakeside,Race 12,NOAKI STAR,1.0,3.86,3.0,1.7,68.4,4.0
 2026-09-02,q1-lakeside,Race 12,PANAMA FLAME,2.0,3.87,4.0,2.1,68.0,7.0
-2026-09-02,q1-lakeside,Race 12,STAYING ALIVE,5.0,3.85,2.0,3.4,68.9,3.0
 2026-09-02,q1-lakeside,Race 12,UNIQUE ABILITY,8.0,3.8,1.0,4.8,69.1,1.0
 2026-09-02,q1-lakeside,Race 13,CARLY BOY MOLLOY,2.0,3.96,5.0,2.6,67.3,6.0
 2026-09-02,q1-lakeside,Race 13,KAIRANGA,1.0,3.83,1.0,1.8,68.3,2.0
@@ -17168,7 +17093,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-09-04,q1-lakeside,Race 11,SPRING RIBBON,8.0,3.97,5.0,3.1,68.9,5.0
 2026-09-04,q1-lakeside,Race 11,TEA ROSE,1.0,4.09,8.0,-0.3,68.5,7.0
 2026-09-04,q1-lakeside,Race 12,ALLEY ACRES,3.0,3.99,5.0,1.2,66.0,7.0
-2026-09-04,q1-lakeside,Race 12,FIRE UP SHAZAM,8.0,3.98,3.0,3.7,70.1,1.0
 2026-09-04,q1-lakeside,Race 12,GOLDEN ART,7.0,4.0,6.0,3.1,69.9,3.0
 2026-09-04,q1-lakeside,Race 12,HARA'S DOLLY,1.0,3.94,1.0,1.0,69.2,2.0
 2026-09-04,q1-lakeside,Race 12,NAUTICAL BLUE,4.0,4.08,7.0,0.9,68.1,5.0
@@ -17217,7 +17141,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-09-04,townsville,Race 07,GUS THE GREAT,7.0,4.0,7.0,2.6,68.7,6.0
 2026-09-04,townsville,Race 07,ON HOLIDAYS,4.0,3.97,5.0,1.5,68.5,7.0
 2026-09-04,townsville,Race 07,SHE'S ALL FIRE,1.0,4.02,8.0,0.8,71.2,5.0
-2026-09-04,townsville,Race 07,SMOOTH BLAST,2.0,3.89,3.0,1.0,70.0,2.0
 2026-09-04,townsville,Race 07,SOUTHPAW MCGRAW,3.0,3.99,6.0,,68.2,8.0
 2026-09-04,townsville,Race 07,WYNDRA ALL SMOKE,5.0,3.76,1.0,1.8,68.6,3.0
 2026-09-04,townsville,Race 07,ZIPPING LIPA,8.0,3.9,4.0,,69.8,4.0
@@ -17511,7 +17434,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-09-07,q-straight,Race 13,TITAN'S OCEAN,8.0,3.98,3.0,10.6,69.7,7.0
 2026-09-07,q-straight,Race 14,CRIMSON WARRIOR,2.0,4.07,4.0,,71.2,6.0
 2026-09-07,q-straight,Race 14,CYCLONE RANGER,5.0,4.05,3.0,8.9,71.9,2.0
-2026-09-07,q-straight,Race 14,GOLDSTAR HECTOR,1.0,4.0,2.0,6.5,71.0,3.0
 2026-09-07,q-straight,Race 14,LADY YOYO,3.0,4.09,5.0,6.8,71.8,4.0
 2026-09-07,q-straight,Race 14,SON OF BOB,8.0,4.11,7.0,,70.4,7.0
 2026-09-07,q-straight,Race 14,SPIRIT RIPPLE,7.0,4.12,8.0,10.0,72.0,5.0
@@ -17546,7 +17468,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-09-08,q1-lakeside,Race 05,GROOVY GEORGIE,5.0,4.56,8.0,3.5,66.0,8.0
 2026-09-08,q1-lakeside,Race 05,LAKODA DOMINO,2.0,4.01,6.0,2.2,69.0,6.0
 2026-09-08,q1-lakeside,Race 05,SONIC SHAZAM,6.0,3.99,5.0,3.4,69.5,5.0
-2026-09-08,q1-lakeside,Race 06,AKULI PHOENIX,7.0,4.05,4.0,2.7,68.1,5.0
 2026-09-08,q1-lakeside,Race 06,SON OF RUPEE,4.0,3.98,1.0,1.7,68.7,4.0
 2026-09-08,q1-lakeside,Race 06,SPRING FABLE,6.0,4.07,6.0,2.1,69.3,3.0
 2026-09-08,q1-lakeside,Race 06,TORPEY HAYZE,2.0,4.02,2.0,0.9,69.2,2.0
@@ -17863,7 +17784,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-09-10,q-straight,Race 10,RAMBLING ACES,7.0,3.99,6.0,5.8,72.6,6.0
 2026-09-10,q-straight,Race 10,SCOTCH BON BONS,6.0,4.07,8.0,5.2,72.0,8.0
 2026-09-10,q-straight,Race 10,SHIAN GABRIELA,3.0,3.85,1.0,,75.1,1.0
-2026-09-10,q-straight,Race 10,SMOKIN' JILL,4.0,3.98,5.0,4.1,72.6,3.0
 2026-09-10,q-straight,Race 10,WISE RICO,2.0,3.93,4.0,3.4,72.4,5.0
 2026-09-10,q-straight,Race 11,CYCLONE RANGER,2.0,4.08,6.0,3.5,73.0,4.0
 2026-09-10,q-straight,Race 11,EVEN MORE,7.0,4.03,4.0,7.0,73.4,3.0
@@ -18046,7 +17966,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-09-11,townsville,Race 03,HOLLY MAGIC,6.0,4.02,7.0,,70.3,7.0
 2026-09-11,townsville,Race 03,KASEY'S WAY,5.0,3.95,2.0,2.5,69.9,3.0
 2026-09-11,townsville,Race 03,MISS ROSALEA,4.0,3.91,1.0,1.6,71.7,6.0
-2026-09-11,townsville,Race 04,AMBER ANNIE,8.0,4.05,8.0,3.7,70.7,2.0
 2026-09-11,townsville,Race 04,CANYA SCARLET,7.0,3.94,3.0,,72.3,3.0
 2026-09-11,townsville,Race 04,FEDERAL BLUE BOY,4.0,3.86,2.0,2.1,71.9,4.0
 2026-09-11,townsville,Race 04,FEDERAL ROCKET,1.0,3.95,4.0,0.9,71.9,7.0
@@ -18088,7 +18007,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-09-11,townsville,Race 10,BIG EASY AL,2.0,4.01,5.0,1.0,71.1,4.0
 2026-09-11,townsville,Race 10,CANYA HELLFIRE,7.0,3.91,3.0,1.9,70.6,1.0
 2026-09-11,townsville,Race 10,NO MORE BEER,3.0,4.02,6.0,,68.9,6.0
-2026-09-11,townsville,Race 10,ORGANISED KAOS,5.0,4.0,4.0,1.8,69.3,5.0
 2026-09-11,townsville,Race 10,PAW STELLA,8.0,3.88,2.0,2.5,71.1,2.0
 2026-09-11,townsville,Race 10,SHE'S SPIRITED,4.0,4.07,8.0,1.7,68.6,7.0
 2026-09-11,townsville,Race 10,SLIM NIKITA,6.0,4.05,7.0,2.3,68.2,8.0
@@ -18312,7 +18230,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-09-14,q-straight,Race 02,TAILORED,3.0,4.15,6.0,6.6,72.1,5.0
 2026-09-14,q-straight,Race 02,WHINGE A LOT,7.0,4.4,7.0,10.2,71.6,7.0
 2026-09-14,q-straight,Race 02,WHIZZ BANG,8.0,4.03,3.0,10.4,71.7,4.0
-2026-09-14,q-straight,Race 03,BLACK IS BACK,2.0,4.0,4.0,7.2,70.9,2.0
 2026-09-14,q-straight,Race 03,GOLDSTAR HENRY,3.0,3.99,2.0,7.5,70.4,5.0
 2026-09-14,q-straight,Race 03,HARD STYLE MISS,7.0,3.99,3.0,9.4,70.5,3.0
 2026-09-14,q-straight,Race 03,HARD STYLE TIGER,5.0,4.04,6.0,,70.1,8.0
@@ -18417,7 +18334,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-09-15,q1-lakeside,Race 03,GOLDSTAR AIMEE,1.0,3.94,4.0,2.2,69.0,3.0
 2026-09-15,q1-lakeside,Race 03,HARA'S DIVA,4.0,3.88,2.0,3.4,70.2,1.0
 2026-09-15,q1-lakeside,Race 03,JAKARI BRITT,6.0,4.02,7.0,3.8,67.7,7.0
-2026-09-15,q1-lakeside,Race 03,LADY SHAZAM,8.0,3.93,3.0,5.8,69.9,2.0
 2026-09-15,q1-lakeside,Race 03,MESSY TESSY,2.0,3.97,6.0,2.4,69.0,5.0
 2026-09-15,q1-lakeside,Race 03,MORETON'S TEN,7.0,3.85,1.0,4.9,69.7,4.0
 2026-09-15,q1-lakeside,Race 04,AKULI PHOENIX,2.0,3.9,2.0,2.5,68.3,3.0
@@ -18729,7 +18645,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-09-17,q-straight,Race 07,BIT UNSURE,7.0,3.93,2.0,,75.5,1.0
 2026-09-17,q-straight,Race 07,CAKE IS YUMMY,1.0,3.8,1.0,4.4,72.5,2.0
 2026-09-17,q-straight,Race 07,GOLDSTAR CRYSTAL,3.0,4.02,6.0,4.6,73.4,3.0
-2026-09-17,q-straight,Race 07,LOVES A CHAT,6.0,3.97,4.0,5.1,72.8,4.0
 2026-09-17,q-straight,Race 07,REDBACK JACK,2.0,4.03,7.0,,73.6,8.0
 2026-09-17,q-straight,Race 07,SUPREME COMANDER,5.0,3.95,3.0,4.8,73.2,5.0
 2026-09-17,q-straight,Race 07,ZABDON SKIPPY,8.0,4.02,5.0,,73.9,6.0
@@ -18794,7 +18709,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-09-17,q2-parklands,Race 05,HOPE'S JACKY,6.0,3.84,2.0,3.1,69.8,1.0
 2026-09-17,q2-parklands,Race 05,MALAWI REBEL,8.0,3.92,5.0,3.5,69.5,2.0
 2026-09-17,q2-parklands,Race 05,MAYWYNS QUETZAL,2.0,3.93,6.0,1.0,68.6,3.0
-2026-09-17,q2-parklands,Race 05,RAY'S ATTACK,4.0,3.84,3.0,2.3,66.3,4.0
 2026-09-17,q2-parklands,Race 06,ADOBE VIDEL,2.0,4.1,5.0,1.1,70.9,6.0
 2026-09-17,q2-parklands,Race 06,IDEA'S GIRL,4.0,3.94,1.0,1.9,72.7,1.0
 2026-09-17,q2-parklands,Race 06,LAUNCH MODE,8.0,4.18,7.0,3.1,71.8,5.0
@@ -19131,7 +19045,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-09-20,q2-parklands,Race 08,NANGAR POLLY,3.0,3.98,2.0,1.6,71.5,1.0
 2026-09-20,q2-parklands,Race 08,NOT HALF BAD,2.0,4.0,3.0,1.0,71.5,4.0
 2026-09-20,q2-parklands,Race 08,POSITIVE PENNY,1.0,4.03,4.0,0.7,69.6,3.0
-2026-09-20,q2-parklands,Race 08,PSIONIC PROWESS,6.0,3.95,1.0,2.6,72.5,5.0
 2026-09-20,q2-parklands,Race 09,ANOTHER IDEA,1.0,3.89,2.0,0.5,71.3,4.0
 2026-09-20,q2-parklands,Race 09,BENTLEY ADA,6.0,3.99,7.0,2.3,67.4,6.0
 2026-09-20,q2-parklands,Race 09,BIONIC BILL,4.0,3.85,1.0,2.6,71.8,1.0
@@ -19347,7 +19260,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-09-22,q1-lakeside,Race 11,SMOKIN' JILL,8.0,4.06,7.0,4.0,71.9,7.0
 2026-09-22,q1-lakeside,Race 11,TWISTED TRUTH,2.0,3.93,2.0,2.1,71.7,1.0
 2026-09-22,q1-lakeside,Race 12,BILLY ABLAZE,7.0,4.02,6.0,2.7,71.3,6.0
-2026-09-22,q1-lakeside,Race 12,HE'S PARANORMAL,6.0,3.98,2.0,2.0,70.5,7.0
 2026-09-22,q1-lakeside,Race 12,JONTY'S GOLDEN,5.0,4.01,5.0,1.5,70.1,8.0
 2026-09-22,q1-lakeside,Race 12,LIGHTNING REECE,1.0,4.0,4.0,-1.2,71.3,4.0
 2026-09-22,q1-lakeside,Race 12,MIGHTY SHAZAM,3.0,4.05,8.0,0.3,72.2,3.0
@@ -19420,7 +19332,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-09-22,townsville,Race 09,BLUE MOON PARTY,4.0,3.84,1.0,1.6,69.5,2.0
 2026-09-22,townsville,Race 09,MISS ROSALEA,2.0,3.96,5.0,1.1,70.1,5.0
 2026-09-22,townsville,Race 09,RUXTON FLAME,1.0,3.88,2.0,0.8,68.8,4.0
-2026-09-22,townsville,Race 09,THREE HEARTS,8.0,3.94,4.0,,69.3,6.0
 2026-09-22,townsville,Race 09,VILLAIN OF MAGIC,5.0,3.91,3.0,1.9,69.8,1.0
 2026-09-22,townsville,Race 09,WEATHER REPORT,7.0,3.99,6.0,2.2,69.4,3.0
 2026-09-22,townsville,Race 10,BE UNITED,6.0,4.13,7.0,1.7,68.6,4.0
@@ -19955,7 +19866,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-09-26,q1-lakeside,Race 09,PAW FREDRICK,3.0,4.12,7.0,-0.3,71.5,7.0
 2026-09-26,q1-lakeside,Race 09,ZIPPING LIPA,4.0,4.03,5.0,0.2,71.7,6.0
 2026-09-26,q1-lakeside,Race 10,ARTHUR STAR,6.0,3.99,5.0,1.2,72.0,3.0
-2026-09-26,q1-lakeside,Race 10,BEAM,4.0,4.08,7.0,0.7,72.5,2.0
 2026-09-26,q1-lakeside,Race 10,DRINK TWISTIES,7.0,3.98,4.0,3.0,72.3,5.0
 2026-09-26,q1-lakeside,Race 10,NEW YORK LIBERTY,3.0,3.89,1.0,-0.3,72.4,1.0
 2026-09-26,q1-lakeside,Race 10,RAPID SPITFIRE,2.0,3.97,3.0,-0.5,71.0,6.0
@@ -27612,3 +27522,129 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-11-30,townsville,Race 11,PANAMA LOCO,2.0,4.09,5.0,0.7,68.1,5.0
 2026-11-30,townsville,Race 11,RUXTON FLAME,6.0,4.14,6.0,,67.4,6.0
 2026-11-30,townsville,Race 11,ZERO FORGING,3.0,3.97,1.0,1.9,68.9,3.0
+2026-12-01,q1-lakeside,Race 01,I'M FABIO,8.0,4.04,2.0,2.1,73.3,1.0
+2026-12-01,q1-lakeside,Race 01,JUST A ROSE,2.0,4.01,1.0,-0.1,70.7,2.0
+2026-12-01,q1-lakeside,Race 01,JUST JO JO,7.0,4.16,4.0,-0.5,71.2,4.0
+2026-12-01,q1-lakeside,Race 01,PENN STATION,5.0,4.62,5.0,2.5,70.8,5.0
+2026-12-01,q1-lakeside,Race 01,SQUIRREL THIEF,1.0,4.04,3.0,-1.0,69.4,3.0
+2026-12-01,q1-lakeside,Race 02,BLACK IS BACK,4.0,4.02,6.0,3.7,68.6,2.0
+2026-12-01,q1-lakeside,Race 02,LAKODA JILL,1.0,3.93,4.0,2.2,67.7,3.0
+2026-12-01,q1-lakeside,Race 02,MOROBE MISCHIEF,5.0,3.93,3.0,3.9,67.0,6.0
+2026-12-01,q1-lakeside,Race 02,SHIAN RAIDER,7.0,3.93,2.0,4.2,66.9,5.0
+2026-12-01,q1-lakeside,Race 02,SHOULD YOU,2.0,3.97,5.0,3.1,68.5,4.0
+2026-12-01,q1-lakeside,Race 02,STACK OF DREAMS,8.0,3.91,1.0,4.4,68.1,1.0
+2026-12-01,q1-lakeside,Race 03,ATOMIC BOOM,4.0,3.84,1.0,3.1,69.3,2.0
+2026-12-01,q1-lakeside,Race 03,COME ON CRITTER,1.0,3.89,4.0,1.9,68.6,5.0
+2026-12-01,q1-lakeside,Race 03,LAKODA MILEY,3.0,3.97,5.0,2.9,66.7,6.0
+2026-12-01,q1-lakeside,Race 03,LAKODA SUMMER,6.0,3.85,2.0,3.7,70.2,1.0
+2026-12-01,q1-lakeside,Race 03,PAPER TRAIL,8.0,3.99,6.0,4.8,68.3,4.0
+2026-12-01,q1-lakeside,Race 03,POLLY'S FLAME,2.0,4.01,7.0,2.3,67.1,7.0
+2026-12-01,q1-lakeside,Race 03,SUPREME FAITH,7.0,3.87,3.0,4.0,69.2,3.0
+2026-12-01,q1-lakeside,Race 04,AKULI PHOENIX,4.0,3.99,1.0,0.3,70.8,4.0
+2026-12-01,q1-lakeside,Race 04,GRAND THUMPER,5.0,4.03,3.0,1.3,70.8,6.0
+2026-12-01,q1-lakeside,Race 04,LADY SHAZAM,8.0,4.1,4.0,2.7,70.7,3.0
+2026-12-01,q1-lakeside,Race 04,OVERSHADOW GUNN,1.0,4.24,6.0,-0.9,71.7,5.0
+2026-12-01,q1-lakeside,Race 04,SHARK TOOTH,7.0,4.11,5.0,1.1,73.7,2.0
+2026-12-01,q1-lakeside,Race 04,TINA SAID NO,2.0,4.0,2.0,-1.6,73.1,1.0
+2026-12-01,q1-lakeside,Race 06,ATLAS,4.0,4.04,5.0,2.2,68.5,5.0
+2026-12-01,q1-lakeside,Race 06,BORNEO FLOKI,5.0,4.17,6.0,1.9,67.8,7.0
+2026-12-01,q1-lakeside,Race 06,JUNGLE GIRL,7.0,4.18,7.0,3.1,69.5,6.0
+2026-12-01,q1-lakeside,Race 06,LOVE BY DESIGN,2.0,3.9,1.0,1.2,69.9,1.0
+2026-12-01,q1-lakeside,Race 06,MIDNIGHT MONICA,3.0,3.99,4.0,1.8,67.8,4.0
+2026-12-01,q1-lakeside,Race 06,RONAN,8.0,3.96,3.0,3.0,70.6,2.0
+2026-12-01,q1-lakeside,Race 06,TIP TOP TAMMY,1.0,3.93,2.0,0.8,68.5,3.0
+2026-12-01,q1-lakeside,Race 06,YVONNE GUNN,6.0,4.26,8.0,2.8,67.8,8.0
+2026-12-01,q1-lakeside,Race 07,DARK EMPRESS,3.0,3.93,1.0,0.3,70.8,5.0
+2026-12-01,q1-lakeside,Race 07,FIRE UP SHAZAM,5.0,4.0,6.0,1.3,72.6,1.0
+2026-12-01,q1-lakeside,Race 07,GET AHEAD TINA,6.0,3.99,4.0,1.8,71.0,3.0
+2026-12-01,q1-lakeside,Race 07,JADE CLOVER,2.0,3.96,3.0,0.0,70.7,7.0
+2026-12-01,q1-lakeside,Race 07,PSIONIC PROWESS,1.0,3.99,5.0,-0.6,71.4,4.0
+2026-12-01,q1-lakeside,Race 07,SHOT OF WHISKY,8.0,3.94,2.0,2.8,71.1,2.0
+2026-12-01,q1-lakeside,Race 07,SMOKIN' JILL,4.0,4.11,7.0,0.8,70.9,6.0
+2026-12-01,q1-lakeside,Race 08,FEDERAL ROCKET,6.0,4.09,8.0,1.5,70.6,5.0
+2026-12-01,q1-lakeside,Race 08,LOST DRAGON,2.0,3.89,1.0,0.1,72.1,2.0
+2026-12-01,q1-lakeside,Race 08,LOVES A CHAT,1.0,4.03,5.0,-1.1,71.2,6.0
+2026-12-01,q1-lakeside,Race 08,RAY'S ATTACK,8.0,3.96,2.0,2.2,70.2,7.0
+2026-12-01,q1-lakeside,Race 08,REGAL WOLF,3.0,4.01,4.0,0.6,72.8,8.0
+2026-12-01,q1-lakeside,Race 08,SPRING DROP,4.0,4.09,7.0,0.8,70.6,1.0
+2026-12-01,q1-lakeside,Race 08,SPRING FABLE,7.0,3.99,3.0,1.7,71.6,4.0
+2026-12-01,q1-lakeside,Race 08,TUSKEN WARRIOR,5.0,4.09,6.0,1.4,72.9,3.0
+2026-12-01,q1-lakeside,Race 09,BEAM,1.0,4.13,6.0,-0.4,71.5,3.0
+2026-12-01,q1-lakeside,Race 09,DRINKING TOWN,7.0,4.01,3.0,1.7,73.0,4.0
+2026-12-01,q1-lakeside,Race 09,HARA'S JACKSON,5.0,3.92,1.0,1.3,73.9,2.0
+2026-12-01,q1-lakeside,Race 09,HE'S PARANORMAL,8.0,4.07,5.0,3.1,69.9,5.0
+2026-12-01,q1-lakeside,Race 09,STAND UP TONY,2.0,3.97,2.0,-0.5,73.3,1.0
+2026-12-01,q1-lakeside,Race 09,WILDASH MAGIC,4.0,4.03,4.0,0.4,71.3,6.0
+2026-12-01,q1-lakeside,Race 10,FEDERAL HARRY,1.0,3.97,5.0,2.0,69.6,4.0
+2026-12-01,q1-lakeside,Race 10,GOLDSTAR HECTOR,2.0,3.94,4.0,2.6,68.5,5.0
+2026-12-01,q1-lakeside,Race 10,GRANDMA LINA,3.0,4.02,6.0,3.2,68.1,6.0
+2026-12-01,q1-lakeside,Race 10,GROUSE MOUSE,4.0,3.86,2.0,3.4,69.2,1.0
+2026-12-01,q1-lakeside,Race 10,PANTHER POTTER,7.0,3.76,1.0,4.1,70.4,2.0
+2026-12-01,q1-lakeside,Race 10,STAYING ALIVE,8.0,3.87,3.0,4.6,69.0,3.0
+2026-12-01,townsville,Race 01,MALI'S CHILLI,7.0,4.06,4.0,4.4,67.8,4.0
+2026-12-01,townsville,Race 01,MISS EMMA MAY,1.0,3.9,2.0,1.5,68.4,3.0
+2026-12-01,townsville,Race 01,SILVER SQUEEZE,3.0,3.93,3.0,2.3,71.1,2.0
+2026-12-01,townsville,Race 01,TARGET POINT,4.0,4.12,5.0,2.5,68.6,5.0
+2026-12-01,townsville,Race 01,UNTAMED TORQUE,6.0,3.85,1.0,2.8,71.0,1.0
+2026-12-01,townsville,Race 02,FARMOR JACUZZIS,5.0,3.91,3.0,2.1,71.6,1.0
+2026-12-01,townsville,Race 02,FURIOUS PHANTOM,2.0,3.92,4.0,1.2,67.2,5.0
+2026-12-01,townsville,Race 02,MIZUKI FLASH,3.0,3.99,7.0,1.6,70.3,3.0
+2026-12-01,townsville,Race 02,PACKHAM ROSE,1.0,3.93,5.0,0.7,68.5,7.0
+2026-12-01,townsville,Race 02,STARRY RAYMAR,7.0,3.96,6.0,3.5,69.0,6.0
+2026-12-01,townsville,Race 02,TEX GUNN,4.0,3.91,2.0,1.6,71.1,2.0
+2026-12-01,townsville,Race 02,THUNDERLASH,6.0,3.89,1.0,2.7,69.3,4.0
+2026-12-01,townsville,Race 04,COMPLEX THINKING,2.0,3.98,4.0,1.5,67.5,5.0
+2026-12-01,townsville,Race 04,DODGEM DASH,1.0,3.82,1.0,1.0,70.6,1.0
+2026-12-01,townsville,Race 04,HARA'S MILENA,3.0,3.83,2.0,2.4,69.9,2.0
+2026-12-01,townsville,Race 04,HIGH GEAR MARIA,8.0,3.95,3.0,3.3,68.7,3.0
+2026-12-01,townsville,Race 04,HONEY BUNNY,6.0,4.01,5.0,2.4,66.8,6.0
+2026-12-01,townsville,Race 04,SHE'S SNAPPY,4.0,4.04,6.0,1.9,68.4,4.0
+2026-12-01,townsville,Race 05,ADAMANT ANDY,7.0,3.96,1.0,2.4,70.5,1.0
+2026-12-01,townsville,Race 05,BASIL FAWLTY,8.0,4.0,4.0,,69.3,2.0
+2026-12-01,townsville,Race 05,DAISY RAY,6.0,4.09,6.0,2.8,68.2,5.0
+2026-12-01,townsville,Race 05,PUDDIN' TIME,1.0,3.96,2.0,0.8,68.0,3.0
+2026-12-01,townsville,Race 05,QUICK FIFTY,4.0,4.05,5.0,2.1,68.6,4.0
+2026-12-01,townsville,Race 05,SIMPLY REIGN,2.0,3.97,3.0,1.3,67.1,6.0
+2026-12-01,townsville,Race 05,SUNSET BOY,5.0,4.2,7.0,1.9,68.5,7.0
+2026-12-01,townsville,Race 06,BLACK FALCON,6.0,4.09,7.0,2.8,69.5,1.0
+2026-12-01,townsville,Race 06,BODHI BUZZ,8.0,4.02,3.0,3.5,67.9,4.0
+2026-12-01,townsville,Race 06,ELSA ESCARGOT,4.0,4.06,6.0,1.8,66.7,7.0
+2026-12-01,townsville,Race 06,LUCKY FIREBALL,1.0,3.97,2.0,1.2,69.0,3.0
+2026-12-01,townsville,Race 06,PASS THE PEPPA,5.0,4.05,5.0,2.1,67.3,6.0
+2026-12-01,townsville,Race 06,TAU CETI,2.0,4.04,4.0,1.5,68.3,5.0
+2026-12-01,townsville,Race 06,WONG GLASS,7.0,3.91,1.0,2.9,69.3,2.0
+2026-12-01,townsville,Race 07,FARMOR AGAIN,4.0,3.77,1.0,1.8,71.0,1.0
+2026-12-01,townsville,Race 07,HARA'S SUZUKI,2.0,3.97,4.0,1.4,68.8,5.0
+2026-12-01,townsville,Race 07,HARPER SPILLER,6.0,4.03,7.0,3.0,71.6,6.0
+2026-12-01,townsville,Race 07,LOCATED,3.0,4.0,5.0,2.0,68.5,4.0
+2026-12-01,townsville,Race 07,NEED A TOW,8.0,3.88,2.0,,71.4,2.0
+2026-12-01,townsville,Race 07,OKLAHOMA,1.0,3.89,3.0,1.0,68.7,8.0
+2026-12-01,townsville,Race 07,ORGANISED KAOS,5.0,4.04,8.0,2.5,67.5,7.0
+2026-12-01,townsville,Race 07,SWIFT CANNON,7.0,4.0,6.0,4.0,71.1,3.0
+2026-12-01,townsville,Race 08,BOMB LUCA,6.0,3.96,7.0,2.2,68.7,8.0
+2026-12-01,townsville,Race 08,CANYA WOW ME,2.0,3.89,4.0,1.1,69.4,3.0
+2026-12-01,townsville,Race 08,CRAB POT,3.0,3.87,3.0,1.4,69.2,5.0
+2026-12-01,townsville,Race 08,HOPEFULLY FAST,5.0,3.76,1.0,1.7,69.1,6.0
+2026-12-01,townsville,Race 08,PICKIN' PIXIES,8.0,3.98,8.0,2.9,69.0,7.0
+2026-12-01,townsville,Race 08,SHE'S SAINTLY,1.0,3.79,2.0,0.7,70.2,2.0
+2026-12-01,townsville,Race 08,SMOOTH BLAST,4.0,3.93,6.0,1.7,70.1,1.0
+2026-12-01,townsville,Race 08,TAKEOVER TARGET,7.0,3.91,5.0,2.6,69.9,3.0
+2026-12-01,townsville,Race 09,AMBER ANNIE,4.0,4.07,6.0,1.3,68.7,3.0
+2026-12-01,townsville,Race 09,BE UNITED,8.0,3.98,5.0,,68.3,5.0
+2026-12-01,townsville,Race 09,CHIVAS CHOICE,7.0,3.94,2.0,2.2,69.0,2.0
+2026-12-01,townsville,Race 09,SHE'S SPIRITED,2.0,3.78,1.0,1.3,69.2,1.0
+2026-12-01,townsville,Race 09,THREE HEARTS,1.0,3.98,4.0,1.0,67.6,6.0
+2026-12-01,townsville,Race 09,VALEENA BOY,5.0,3.94,3.0,1.6,68.7,4.0
+2026-12-01,townsville,Race 10,BARNSLEY,7.0,4.01,5.0,,68.5,5.0
+2026-12-01,townsville,Race 10,BLUE MOON PARTY,4.0,3.92,2.0,1.5,68.9,4.0
+2026-12-01,townsville,Race 10,DREAM QUEEN,5.0,4.0,3.0,2.1,67.6,6.0
+2026-12-01,townsville,Race 10,MOONLIT SKIES,2.0,4.01,4.0,1.2,69.3,2.0
+2026-12-01,townsville,Race 10,PIZZA THIEF,1.0,3.9,1.0,0.9,69.3,3.0
+2026-12-01,townsville,Race 10,WHITNEY GIRL,8.0,4.04,6.0,2.5,70.1,1.0
+2026-12-01,townsville,Race 11,BRUNSWICK DREAM,4.0,4.04,6.0,2.1,70.1,6.0
+2026-12-01,townsville,Race 11,HARA'S BLUEY,8.0,3.95,4.0,,70.4,4.0
+2026-12-01,townsville,Race 11,HE'S PEEKING,6.0,3.89,2.0,2.7,70.7,3.0
+2026-12-01,townsville,Race 11,LURE DETECTIVE,7.0,4.15,7.0,2.7,67.6,7.0
+2026-12-01,townsville,Race 11,OORAH,2.0,3.96,5.0,1.4,69.3,5.0
+2026-12-01,townsville,Race 11,PHOENIX SILVER,1.0,3.95,3.0,0.8,70.2,1.0
+2026-12-01,townsville,Race 11,WHITE CAR,3.0,3.85,1.0,1.7,69.5,2.0
