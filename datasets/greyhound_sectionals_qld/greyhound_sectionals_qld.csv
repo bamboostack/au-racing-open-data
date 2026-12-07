@@ -496,7 +496,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2025-10-13,q-straight,Race 14,SPEEDING FINE,3.0,4.01,5.0,6.4,71.2,5.0
 2025-10-14,q1-lakeside,Race 01,CHEVY ROSE,4.0,4.0,1.0,1.4,71.1,7.0
 2025-10-14,q1-lakeside,Race 01,HIGHEST MOUSE,8.0,4.02,3.0,2.1,69.9,5.0
-2025-10-14,q1-lakeside,Race 01,RIO RAGNAR,2.0,4.0,2.0,0.8,71.9,1.0
 2025-10-14,q1-lakeside,Race 02,BEE'S THE WORD,4.0,4.0,5.0,3.1,69.0,3.0
 2025-10-14,q1-lakeside,Race 02,BLACK FEATURE,6.0,3.87,1.0,3.8,68.7,1.0
 2025-10-14,q1-lakeside,Race 02,BOOM BOOM BERNIE,2.0,3.97,4.0,2.6,67.1,4.0
@@ -3013,7 +3012,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2025-12-16,q1-lakeside,Race 05,HOLLY MOO MOO,8.0,4.06,2.0,3.8,68.4,4.0
 2025-12-16,q1-lakeside,Race 05,NIGHTMARE RUN,7.0,3.96,1.0,2.9,70.6,1.0
 2025-12-16,q1-lakeside,Race 05,SIMPLY FRIENDS,1.0,4.08,5.0,0.5,68.6,5.0
-2025-12-16,q1-lakeside,Race 06,COUNTRY FORM,6.0,4.01,2.0,3.0,72.1,1.0
 2025-12-16,q1-lakeside,Race 06,RED HOT KIWI,1.0,4.03,3.0,0.9,67.8,3.0
 2025-12-16,q1-lakeside,Race 07,SIN CITY SISTER,8.0,4.14,4.0,2.4,70.6,3.0
 2025-12-16,q1-lakeside,Race 08,FORE SHORE,7.0,3.91,1.0,2.5,71.8,2.0
@@ -3258,7 +3256,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2025-12-23,q1-lakeside,Race 10,RENT FREE,5.0,4.13,7.0,1.8,70.3,6.0
 2025-12-23,q1-lakeside,Race 11,DUSTY JAZZ,3.0,3.97,2.0,0.6,71.2,6.0
 2025-12-23,q1-lakeside,Race 11,HARA'S CHUCK,7.0,3.97,3.0,1.7,71.0,4.0
-2025-12-23,q1-lakeside,Race 11,ZIPPING NARWHAL,6.0,4.12,7.0,1.9,70.0,7.0
 2025-12-23,q1-lakeside,Race 12,FENDI EXPRESS,3.0,4.04,4.0,1.0,73.5,6.0
 2025-12-24,q1-lakeside,Race 01,BRODIE AND ME,8.0,4.15,8.0,4.8,68.2,5.0
 2025-12-24,q1-lakeside,Race 01,COMMISSAR CAIN,3.0,4.02,5.0,2.9,66.8,7.0
@@ -3547,7 +3544,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-01-01,q2-parklands,Race 11,WHISKEY MCGRAW,1.0,4.1,7.0,0.4,71.2,2.0
 2026-01-01,q2-parklands,Race 12,JUNIPER ROSE,4.0,3.95,6.0,,67.8,7.0
 2026-01-01,q2-parklands,Race 12,QUICK BISCUIT,5.0,3.96,7.0,2.6,67.8,6.0
-2026-01-01,q2-parklands,Race 12,SWEETEST OF ALL,8.0,3.78,1.0,3.2,71.3,1.0
 2026-01-02,q1-lakeside,Race 01,AURORA'S GEM,5.0,4.1,6.0,1.8,68.2,5.0
 2026-01-02,q1-lakeside,Race 01,BRODIE AND ME,6.0,4.21,8.0,2.4,67.1,7.0
 2026-01-02,q1-lakeside,Race 01,GIGLIO,2.0,4.1,5.0,0.7,68.3,6.0
@@ -4402,7 +4398,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-01-25,q2-parklands,Race 02,SIN CITY SISTER,3.0,4.04,1.0,1.2,66.8,6.0
 2026-01-25,q2-parklands,Race 02,UNTRAINED EYE,8.0,4.13,6.0,4.1,66.9,7.0
 2026-01-25,q2-parklands,Race 03,DEEP STATE,1.0,4.08,4.0,1.0,70.0,5.0
-2026-01-25,q2-parklands,Race 03,FLAMING BLOSSOM,6.0,4.14,7.0,2.7,69.3,4.0
 2026-01-25,q2-parklands,Race 04,FANCIFUL,1.0,3.9,1.0,0.9,69.6,1.0
 2026-01-25,q2-parklands,Race 04,MOSSY BOOTS,4.0,4.05,2.0,1.8,71.1,2.0
 2026-01-25,q2-parklands,Race 04,SIR GIDEON,6.0,4.22,6.0,2.4,68.8,4.0
@@ -7539,7 +7534,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-04-18,q1-lakeside,Race 04,DOOGIE MCGRAW,1.0,4.85,8.0,-0.9,72.0,7.0
 2026-04-18,q1-lakeside,Race 04,WIZARD SAID,7.0,4.74,5.0,2.4,70.8,4.0
 2026-04-18,q1-lakeside,Race 06,BUILT RIGHT,3.0,4.0,3.0,-0.1,71.5,5.0
-2026-04-18,q1-lakeside,Race 06,LIVING LEGEND,8.0,4.02,5.0,2.8,73.4,1.0
 2026-04-18,q1-lakeside,Race 07,FAST EDDIE,3.0,3.91,2.0,0.4,71.7,7.0
 2026-04-18,q1-lakeside,Race 07,TRUE LEGEND,5.0,4.05,7.0,0.4,71.2,2.0
 2026-04-18,q1-lakeside,Race 08,FANCIFUL,3.0,3.91,1.0,-0.7,71.6,4.0
@@ -8589,7 +8583,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-05-14,q-straight,Race 08,ZIPPING HOULIHAN,2.0,3.82,1.0,1.9,71.7,8.0
 2026-05-14,q-straight,Race 09,DENIM BEACH,8.0,3.95,7.0,6.7,73.1,2.0
 2026-05-14,q-straight,Race 09,WHAT'S THE PRICE,7.0,3.93,5.0,6.1,71.2,6.0
-2026-05-14,q-straight,Race 10,BARDWELL,8.0,3.97,8.0,7.3,72.2,6.0
 2026-05-14,q-straight,Race 10,HOCKING,4.0,3.88,3.0,3.3,72.6,4.0
 2026-05-14,q-straight,Race 10,ICE RIDER,3.0,3.88,2.0,3.0,72.0,5.0
 2026-05-14,q-straight,Race 11,IT'S A PROMISE,8.0,3.88,2.0,6.9,69.2,7.0
@@ -9098,7 +9091,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-05-24,q2-parklands,Race 04,ZIPPING BOGART,1.0,4.19,5.0,0.6,69.7,7.0
 2026-05-24,q2-parklands,Race 05,JENNY DUTTON,1.0,4.12,5.0,1.0,71.4,2.0
 2026-05-24,q2-parklands,Race 05,KICKER ZOOM,2.0,3.95,1.0,1.9,72.1,6.0
-2026-05-24,q2-parklands,Race 05,PILTON VIEW,7.0,4.0,2.0,3.3,71.0,1.0
 2026-05-24,q2-parklands,Race 07,BOOM BAM RANGER,8.0,3.88,3.0,3.5,70.4,2.0
 2026-05-24,q2-parklands,Race 07,FEDERAL ODDS,5.0,3.84,2.0,1.9,71.8,1.0
 2026-05-24,q2-parklands,Race 07,HARA'S MILENA,1.0,3.96,5.0,0.5,69.7,3.0
@@ -9386,7 +9378,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-05-28,q1-lakeside,Race 01,JANE'S MAGIC,1.0,3.92,2.0,-0.5,71.5,7.0
 2026-05-28,q1-lakeside,Race 01,LIVING LEGEND,3.0,4.05,6.0,0.1,73.8,1.0
 2026-05-28,q1-lakeside,Race 02,GOLDSTAR PRADA,1.0,4.14,5.0,1.6,70.6,1.0
-2026-05-28,q1-lakeside,Race 03,DAYSEA'S CHIEF,1.0,3.94,2.0,0.9,71.9,4.0
 2026-05-28,q1-lakeside,Race 03,FIRETHORN,8.0,3.93,1.0,3.0,72.2,1.0
 2026-05-28,q1-lakeside,Race 03,GOLDSTAR JASPER,6.0,4.1,7.0,3.7,69.9,7.0
 2026-05-28,q1-lakeside,Race 03,JOANNE,7.0,4.04,6.0,2.8,70.6,3.0
@@ -9525,7 +9516,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-05-31,q2-parklands,Race 07,FREE SETTLER,2.0,3.93,7.0,1.1,69.7,6.0
 2026-05-31,q2-parklands,Race 07,SUPER SEAFARER,6.0,3.96,8.0,3.0,68.0,7.0
 2026-05-31,q2-parklands,Race 09,DEATH ADDER,6.0,3.95,7.0,2.8,69.2,6.0
-2026-05-31,q2-parklands,Race 09,ROCKABYE BABY,4.0,3.87,3.0,2.0,69.2,7.0
 2026-05-31,q2-parklands,Race 10,CANYA BOLT,2.0,3.88,2.0,1.4,69.9,4.0
 2026-05-31,rockhampton,Race 01,BOULDY BULLET,2.0,3.94,7.0,1.4,68.5,6.0
 2026-05-31,rockhampton,Race 01,UNTAMED CHARM,6.0,3.79,2.0,2.5,67.8,5.0
@@ -9936,7 +9926,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-06-06,q2-parklands,Race 06,SELECT KYRON,8.0,3.92,6.0,4.1,68.3,5.0
 2026-06-06,q2-parklands,Race 06,SHE'S ALL FIRE,5.0,3.89,4.0,2.7,69.4,2.0
 2026-06-06,q2-parklands,Race 06,ZIPPING CHEBET,2.0,3.94,7.0,1.3,69.9,6.0
-2026-06-06,q2-parklands,Race 07,BACKCREEK BENNY,8.0,4.02,8.0,3.7,68.5,4.0
 2026-06-06,q2-parklands,Race 07,GUNNING BANDIT,5.0,3.89,5.0,,71.0,6.0
 2026-06-06,q2-parklands,Race 07,HOWDY ELISE,4.0,3.91,7.0,2.1,68.0,8.0
 2026-06-06,q2-parklands,Race 07,ROSS THE BOSS,3.0,3.82,1.0,1.6,71.3,1.0
@@ -9965,14 +9954,12 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-06-07,q2-parklands,Race 03,LADY SCOTCH,7.0,4.06,8.0,3.0,65.4,8.0
 2026-06-07,q2-parklands,Race 04,INTEGRITY LARI,8.0,4.12,5.0,2.8,69.8,5.0
 2026-06-07,q2-parklands,Race 06,HERE'S THE PLAN,6.0,3.94,5.0,2.7,66.6,3.0
-2026-06-07,q2-parklands,Race 06,OLIVER HALF,2.0,3.95,6.0,,68.4,4.0
 2026-06-07,q2-parklands,Race 06,RECIPROCATED,8.0,3.92,2.0,4.1,68.1,6.0
 2026-06-07,q2-parklands,Race 07,HARA'S FRANKIE,2.0,3.88,4.0,1.2,69.9,3.0
 2026-06-07,q2-parklands,Race 07,TAHITIAN GIRL,7.0,3.86,3.0,3.5,67.1,4.0
 2026-06-07,q2-parklands,Race 07,WARM HUGS,5.0,4.03,8.0,2.9,69.3,5.0
 2026-06-07,q2-parklands,Race 09,GO WILD BLUE,5.0,3.94,2.0,3.3,68.9,3.0
 2026-06-07,q2-parklands,Race 09,SAGACIOUS SYD,7.0,3.98,6.0,4.0,69.4,5.0
-2026-06-07,q2-parklands,Race 09,SIMULATE,8.0,3.97,5.0,4.6,68.4,8.0
 2026-06-07,q2-parklands,Race 09,SOMEONE'S IDEA,2.0,3.99,7.0,1.8,68.8,6.0
 2026-06-07,q2-parklands,Race 10,POCKET PICKER,6.0,4.06,6.0,2.0,67.9,6.0
 2026-06-07,q2-parklands,Race 10,WAY STAR,1.0,3.96,4.0,0.5,68.4,5.0
@@ -10260,7 +10247,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-06-11,q2-parklands,Race 05,KINGSBRAE BRETT,6.0,4.08,5.0,2.5,70.8,1.0
 2026-06-11,q2-parklands,Race 05,SOIREE,7.0,4.09,7.0,3.0,70.3,4.0
 2026-06-11,q2-parklands,Race 06,CUMBRIA CHRISSY,1.0,3.87,4.0,0.4,70.9,2.0
-2026-06-11,q2-parklands,Race 06,DAYSEA'S RORY,7.0,3.95,7.0,2.8,69.1,5.0
 2026-06-11,q2-parklands,Race 06,KEEP ROLLING,4.0,3.88,5.0,1.9,69.9,1.0
 2026-06-11,q2-parklands,Race 06,ROSS THE BOSS,3.0,3.83,3.0,1.5,70.1,3.0
 2026-06-11,q2-parklands,Race 07,CONSIGLIERE,6.0,3.84,1.0,2.1,69.7,1.0
@@ -10323,7 +10309,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-06-12,q1-lakeside,Race 08,WAIKARIE KATIE,8.0,4.08,6.0,3.2,68.8,7.0
 2026-06-12,q1-lakeside,Race 09,ASTON RENMINBI,3.0,3.95,4.0,1.3,70.7,5.0
 2026-06-12,q1-lakeside,Race 09,SEAWAY CRUISER,8.0,3.95,3.0,3.9,71.1,6.0
-2026-06-12,q1-lakeside,Race 11,ASTON BARBIE,7.0,3.84,1.0,2.7,68.8,2.0
 2026-06-12,q1-lakeside,Race 11,BORNEO KAWAII,5.0,3.92,3.0,1.6,70.5,1.0
 2026-06-12,q1-lakeside,Race 11,HAYDEN'S GIFT,3.0,4.09,8.0,0.4,69.2,6.0
 2026-06-12,q1-lakeside,Race 11,ODDS ARE GOOD,6.0,3.94,5.0,2.6,68.7,8.0
@@ -10366,7 +10351,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-06-12,townsville,Race 12,MONEYBALL,7.0,4.03,5.0,2.6,66.8,6.0
 2026-06-12,townsville,Race 12,OUTLAW BILLY,3.0,3.95,3.0,,69.0,3.0
 2026-06-13,q1-lakeside,Race 01,ASKERN VIOLET,7.0,3.89,1.0,3.3,73.1,1.0
-2026-06-13,q1-lakeside,Race 01,BANANA LECLERC,8.0,4.15,8.0,2.9,71.4,3.0
 2026-06-13,q1-lakeside,Race 01,GUS THE GANGSTER,1.0,4.06,4.0,-0.9,69.9,6.0
 2026-06-13,q1-lakeside,Race 01,INGLEWOOD STAR,2.0,4.08,5.0,-0.2,71.3,7.0
 2026-06-13,q1-lakeside,Race 01,PARTY PANTS,5.0,4.08,6.0,2.1,70.2,4.0
@@ -10422,7 +10406,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-06-14,q2-parklands,Race 06,CAPYBARA,6.0,3.93,6.0,3.1,68.8,4.0
 2026-06-14,q2-parklands,Race 06,HARA'S PICKLE,1.0,3.82,1.0,0.5,72.1,1.0
 2026-06-14,q2-parklands,Race 06,SUNLIT AMBER,3.0,3.86,3.0,1.4,68.7,2.0
-2026-06-14,q2-parklands,Race 07,HARA'S LOKI,5.0,3.99,6.0,2.7,67.4,4.0
 2026-06-14,q2-parklands,Race 07,LEE FITZ,1.0,3.85,1.0,0.8,69.5,5.0
 2026-06-14,q2-parklands,Race 07,NURSE CHRISTINA,4.0,3.99,5.0,2.2,66.5,7.0
 2026-06-14,q2-parklands,Race 07,RAPID LULU,7.0,3.96,4.0,3.8,68.9,3.0
@@ -11373,7 +11356,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-06-28,q2-parklands,Race 10,DEAL 'EM HIGH,4.0,3.96,5.0,1.8,68.4,5.0
 2026-06-28,q2-parklands,Race 10,FIRE TEARS,8.0,3.92,3.0,3.0,68.5,1.0
 2026-06-28,q2-parklands,Race 10,HARA'S PICKLE,6.0,3.91,2.0,2.4,72.0,2.0
-2026-06-28,q2-parklands,Race 11,COOLHAND CHLOE,4.0,3.89,1.0,2.4,68.7,1.0
 2026-06-28,q2-parklands,Race 11,OLIVER HALF,6.0,3.94,4.0,2.9,68.1,6.0
 2026-06-28,q2-parklands,Race 12,PROFESSOR SHOGUN,4.0,3.9,3.0,2.0,67.7,6.0
 2026-06-28,rockhampton,Race 01,BOULDY BULLET,4.0,3.91,3.0,2.5,68.0,4.0
@@ -12198,7 +12180,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-07-11,q2-parklands,Race 02,BACARDI GIRL,6.0,3.89,1.0,2.4,68.4,2.0
 2026-07-11,q2-parklands,Race 02,LAKEVIEW HUNTER,5.0,4.12,7.0,1.7,67.4,4.0
 2026-07-11,q2-parklands,Race 02,SOIREE,2.0,4.04,6.0,1.1,68.4,1.0
-2026-07-11,q2-parklands,Race 02,TRUMPET TEARS,1.0,4.0,4.0,0.7,66.3,5.0
 2026-07-11,q2-parklands,Race 03,BLUE ROCKET SHIP,7.0,3.89,4.0,,71.1,3.0
 2026-07-11,q2-parklands,Race 04,ALIIR,3.0,3.85,1.0,1.4,70.7,1.0
 2026-07-11,q2-parklands,Race 04,BREAKOUT LAD,1.0,3.97,7.0,1.5,69.7,3.0
@@ -12698,14 +12679,11 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-07-18,q1-lakeside,Race 06,SHE'S PEAKIN',5.0,3.88,2.0,2.5,72.6,3.0
 2026-07-18,q1-lakeside,Race 06,WINGS OF FURY,3.0,3.96,5.0,2.0,72.5,5.0
 2026-07-18,q1-lakeside,Race 07,CANYA NUCLEAR,8.0,3.97,6.0,3.9,72.5,5.0
-2026-07-18,q1-lakeside,Race 07,IDEA'S GIRL,7.0,3.82,2.0,3.4,73.9,3.0
 2026-07-18,q1-lakeside,Race 07,TWO CENT TILLY,6.0,3.93,4.0,3.2,73.0,6.0
-2026-07-18,q1-lakeside,Race 07,ZIPPING LEE,2.0,3.78,1.0,2.2,73.7,2.0
 2026-07-18,q1-lakeside,Race 08,BEAST ROYALE,1.0,4.08,7.0,1.2,71.0,5.0
 2026-07-18,q1-lakeside,Race 08,DAYSEA'S CHIEF,2.0,3.89,4.0,1.3,72.1,2.0
 2026-07-18,q1-lakeside,Race 08,HIGHWAY PRINCESS,7.0,3.89,3.0,2.5,70.1,8.0
 2026-07-18,q1-lakeside,Race 08,KINGSBRAE BRETT,6.0,4.1,8.0,3.1,72.5,4.0
-2026-07-18,q1-lakeside,Race 08,ONE RACKET,3.0,3.87,2.0,1.8,69.5,7.0
 2026-07-18,q1-lakeside,Race 09,BENTLEY SVEN,2.0,3.96,3.0,0.1,72.8,4.0
 2026-07-18,q1-lakeside,Race 09,ENTERTAINING,1.0,3.94,2.0,-1.0,73.9,2.0
 2026-07-18,q1-lakeside,Race 09,MILCHICK,5.0,4.07,6.0,2.5,71.7,3.0
@@ -12736,7 +12714,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-07-19,q2-parklands,Race 06,ASTON TOLHURST,2.0,3.98,7.0,1.0,70.5,7.0
 2026-07-19,q2-parklands,Race 06,GO WILD BLUE,8.0,3.91,4.0,3.5,68.3,3.0
 2026-07-19,q2-parklands,Race 06,KONSTANTIN,6.0,3.87,2.0,3.1,69.2,4.0
-2026-07-19,q2-parklands,Race 06,OLIVER STUBBY,4.0,3.98,6.0,1.5,69.3,5.0
 2026-07-19,q2-parklands,Race 06,ZIPPING MEHARY,3.0,3.8,1.0,1.5,71.2,1.0
 2026-07-19,q2-parklands,Race 07,BLUEY IS BOUJEE,1.0,3.91,5.0,0.4,70.1,3.0
 2026-07-19,q2-parklands,Race 07,ZEPHYR,3.0,3.88,3.0,,70.8,2.0
@@ -12867,7 +12844,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-07-21,q1-lakeside,Race 12,BAREFOOT ROYALE,2.0,4.02,6.0,-0.8,72.3,6.0
 2026-07-21,q1-lakeside,Race 12,CORNERSTONE,4.0,4.07,8.0,0.3,70.4,5.0
 2026-07-21,q1-lakeside,Race 12,LOCO RYDER,8.0,4.02,7.0,2.6,72.2,7.0
-2026-07-21,q1-lakeside,Race 12,PAID IN GLORY,7.0,4.02,5.0,1.8,70.2,8.0
 2026-07-21,q1-lakeside,Race 13,BURRINGBAR REBEL,8.0,3.96,4.0,3.3,72.1,3.0
 2026-07-21,q1-lakeside,Race 13,CANYA ATOMIC,4.0,3.89,2.0,1.2,72.7,2.0
 2026-07-21,q1-lakeside,Race 13,CANYA ROMANCE,1.0,3.86,1.0,-0.8,74.5,1.0
@@ -13200,7 +13176,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-07-25,q1-lakeside,Race 09,DARCY DAKOTA,1.0,3.9,2.0,-0.3,70.9,6.0
 2026-07-25,q1-lakeside,Race 09,OXIDISATION,4.0,3.92,3.0,0.5,70.3,7.0
 2026-07-25,q1-lakeside,Race 09,WINSOME JET,2.0,4.0,5.0,-1.1,71.9,3.0
-2026-07-25,q1-lakeside,Race 09,ZIPPING KRAVITZ,7.0,3.94,4.0,1.9,74.4,1.0
 2026-07-25,q1-lakeside,Race 10,CHAD POWERS,4.0,3.99,1.0,1.7,72.9,1.0
 2026-07-25,q1-lakeside,Race 10,CORNERSTONE,8.0,4.09,6.0,2.9,69.4,7.0
 2026-07-25,q1-lakeside,Race 10,NANGAR ROOKIE,5.0,4.09,7.0,1.1,72.1,5.0
@@ -13727,7 +13702,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-08-01,q1-lakeside,Race 02,LUCKY TIME,1.0,4.03,4.0,-0.4,70.7,3.0
 2026-08-01,q1-lakeside,Race 02,UTAH GUNN,2.0,4.1,6.0,0.2,71.7,6.0
 2026-08-01,q1-lakeside,Race 03,RECONSTRUCTION,7.0,4.06,7.0,2.4,71.3,7.0
-2026-08-01,q1-lakeside,Race 03,RITZA RINGER,2.0,4.2,8.0,-1.0,73.4,3.0
 2026-08-01,q1-lakeside,Race 03,VENATOR,8.0,4.03,6.0,2.8,71.1,8.0
 2026-08-01,q1-lakeside,Race 03,ZIPPING MEHARY,4.0,3.94,3.0,1.1,71.5,6.0
 2026-08-01,q1-lakeside,Race 04,ARMARTA,7.0,3.95,2.0,1.4,71.2,2.0
@@ -13740,7 +13714,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-08-01,q1-lakeside,Race 05,DASHING NANDO,4.0,3.9,3.0,2.3,68.6,7.0
 2026-08-01,q1-lakeside,Race 05,DAYSEA'S SHELLY,3.0,3.91,4.0,2.0,70.3,2.0
 2026-08-01,q1-lakeside,Race 05,JAVEN'S SHOT,7.0,3.99,5.0,3.1,69.9,5.0
-2026-08-01,q1-lakeside,Race 05,SURREALIST,8.0,4.04,6.0,3.5,70.5,4.0
 2026-08-01,q1-lakeside,Race 06,BAREFOOT RASCAL,7.0,4.03,5.0,2.3,72.1,3.0
 2026-08-01,q1-lakeside,Race 06,JANE'S MAGIC,8.0,3.94,1.0,1.8,69.4,4.0
 2026-08-01,q1-lakeside,Race 06,PRETTY POSH,4.0,4.13,8.0,0.7,72.5,7.0
@@ -14234,7 +14207,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-08-06,q2-parklands,Race 11,HARA'S LOKI,5.0,3.99,6.0,1.6,69.4,2.0
 2026-08-06,q2-parklands,Race 11,HARA'S PICKLE,1.0,3.92,4.0,0.4,70.4,7.0
 2026-08-06,q2-parklands,Race 11,SCARCITY,8.0,3.87,2.0,2.7,69.3,4.0
-2026-08-06,q2-parklands,Race 11,SHE'S MAYHEM,7.0,3.9,3.0,2.4,69.0,5.0
 2026-08-06,q2-parklands,Race 12,ABODE'S TRILOGY,3.0,3.86,1.0,2.2,70.6,4.0
 2026-08-06,q2-parklands,Race 12,HEY JACK,6.0,3.99,6.0,3.5,67.9,8.0
 2026-08-06,q2-parklands,Race 12,HOCKING,2.0,3.88,2.0,1.5,70.9,2.0
@@ -14362,7 +14334,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-08-08,q1-lakeside,Race 05,LUCKY TIME,3.0,4.1,8.0,1.1,71.5,1.0
 2026-08-08,q1-lakeside,Race 05,MILCHICK,7.0,4.01,5.0,2.1,69.3,3.0
 2026-08-08,q1-lakeside,Race 05,NOBBY,4.0,4.01,4.0,1.0,69.5,5.0
-2026-08-08,q1-lakeside,Race 05,RUBY SLIPPER,2.0,4.0,3.0,0.3,67.3,6.0
 2026-08-08,q1-lakeside,Race 06,BLOW BAYOU,1.0,3.94,3.0,-0.7,71.1,6.0
 2026-08-08,q1-lakeside,Race 06,DAYSEA'S KURT,6.0,3.93,1.0,1.0,70.3,4.0
 2026-08-08,q1-lakeside,Race 06,HE'S REGAL,3.0,3.99,5.0,0.2,71.8,5.0
@@ -14868,7 +14839,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-08-14,q1-lakeside,Race 06,HURDLER,7.0,4.15,8.0,4.4,67.7,8.0
 2026-08-14,q1-lakeside,Race 06,RAPTOR GIRL,8.0,3.91,1.0,3.0,69.9,1.0
 2026-08-14,q1-lakeside,Race 06,REDMAN JOHNNY,5.0,4.11,7.0,2.5,69.5,3.0
-2026-08-14,q1-lakeside,Race 06,SWEET LADETTE,2.0,3.93,2.0,0.3,70.0,2.0
 2026-08-14,q1-lakeside,Race 06,VELOCITY COMMIT,3.0,3.95,3.0,1.0,67.2,5.0
 2026-08-14,q1-lakeside,Race 07,FOXY FAWN,1.0,4.0,5.0,0.4,68.6,3.0
 2026-08-14,q1-lakeside,Race 07,LITTLE ROWDY,6.0,3.98,3.0,3.1,67.9,7.0
@@ -14965,7 +14935,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-08-15,q1-lakeside,Race 03,RITZA RINGER,2.0,3.9,3.0,1.6,73.2,2.0
 2026-08-15,q1-lakeside,Race 04,GOLDEN PHARAOH,2.0,3.94,2.0,-0.7,73.2,4.0
 2026-08-15,q1-lakeside,Race 04,GRAMERCY BEAT,6.0,3.99,6.0,1.7,72.6,3.0
-2026-08-15,q1-lakeside,Race 04,GRAMERCY GARRY,8.0,3.97,5.0,2.9,73.7,1.0
 2026-08-15,q1-lakeside,Race 04,HE'S REGAL,7.0,3.95,3.0,2.4,74.8,2.0
 2026-08-15,q1-lakeside,Race 04,MAGNIFICENT DROP,4.0,4.01,7.0,1.2,71.1,7.0
 2026-08-15,q1-lakeside,Race 04,ON THE WHISPER,5.0,4.09,8.0,2.0,72.3,5.0
@@ -15015,7 +14984,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-08-16,q2-parklands,Race 02,EVENING EVERYONE,7.0,4.24,8.0,3.4,68.7,5.0
 2026-08-16,q2-parklands,Race 02,FAST MUSTANG,3.0,3.93,1.0,1.6,68.1,7.0
 2026-08-16,q2-parklands,Race 02,JUNGLE GIRL,6.0,4.14,7.0,1.8,68.4,8.0
-2026-08-16,q2-parklands,Race 02,TANK SURE CAN,1.0,3.98,5.0,0.7,68.8,2.0
 2026-08-16,q2-parklands,Race 02,TRIGGER POINT,4.0,3.95,4.0,2.6,68.9,4.0
 2026-08-16,q2-parklands,Race 03,BREMER BOY,1.0,3.96,4.0,0.5,70.6,3.0
 2026-08-16,q2-parklands,Race 03,BURNSIDE GARY,3.0,4.08,7.0,1.0,70.1,5.0
@@ -15028,12 +14996,10 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-08-16,q2-parklands,Race 04,MIGHTY GENIE,3.0,3.92,5.0,1.8,66.4,8.0
 2026-08-16,q2-parklands,Race 04,PILTON VIEW,8.0,3.91,3.0,3.8,71.0,1.0
 2026-08-16,q2-parklands,Race 04,PROFESSOR SHOGUN,7.0,3.94,6.0,3.4,67.0,6.0
-2026-08-16,q2-parklands,Race 05,HOOKED ON DOLLY,5.0,4.19,7.0,2.3,68.1,8.0
 2026-08-16,q2-parklands,Race 05,NARINGAL BOY,7.0,4.13,6.0,2.5,71.4,7.0
 2026-08-16,q2-parklands,Race 05,SIX DOLPHINS,6.0,4.06,2.0,2.1,67.2,6.0
 2026-08-16,q2-parklands,Race 05,SUNSET DREAM,2.0,3.98,1.0,1.8,70.0,3.0
 2026-08-16,q2-parklands,Race 06,BRUNSWICK FLYER,4.0,4.23,8.0,1.6,69.4,4.0
-2026-08-16,q2-parklands,Race 06,NANGAR POLLY,6.0,3.99,2.0,2.2,71.3,3.0
 2026-08-16,q2-parklands,Race 06,NANGAR ZARA,2.0,4.1,6.0,1.3,70.4,5.0
 2026-08-16,q2-parklands,Race 06,RIORSON BALE,1.0,4.08,5.0,0.7,73.0,2.0
 2026-08-16,q2-parklands,Race 06,WATCH MY SIX,7.0,4.13,7.0,2.7,69.8,7.0
@@ -15069,7 +15035,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-08-16,rockhampton,Race 03,MATILDA HAYZE,2.0,3.9,6.0,1.8,69.0,4.0
 2026-08-16,rockhampton,Race 04,JACKPOT JUNIOR,8.0,3.8,5.0,4.0,66.0,4.0
 2026-08-16,rockhampton,Race 04,TEGAN HAYZE,1.0,3.96,8.0,0.7,66.0,7.0
-2026-08-16,rockhampton,Race 04,WYNDRA ALL SMOKE,7.0,3.74,2.0,3.4,67.6,1.0
 2026-08-16,rockhampton,Race 06,CUSTODY,7.0,4.0,7.0,3.0,70.0,4.0
 2026-08-16,rockhampton,Race 06,DOZEN DONUTS,2.0,3.88,3.0,1.6,69.2,5.0
 2026-08-16,rockhampton,Race 06,KOOLBOO KID,6.0,3.92,5.0,2.3,70.4,3.0
@@ -15549,7 +15514,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-08-21,q1-lakeside,Race 06,MY SNAP,6.0,4.1,7.0,3.6,69.4,5.0
 2026-08-21,q1-lakeside,Race 06,SING MY SONG,2.0,4.01,4.0,-0.2,69.9,2.0
 2026-08-21,q1-lakeside,Race 07,AUSSIE ZIP,3.0,4.06,7.0,1.2,70.3,2.0
-2026-08-21,q1-lakeside,Race 07,FAST FELIX,2.0,4.01,5.0,1.1,68.2,7.0
 2026-08-21,q1-lakeside,Race 07,PROFESSOR SAXON,7.0,4.05,6.0,2.8,69.0,6.0
 2026-08-21,q1-lakeside,Race 07,SWEET LADETTE,8.0,3.92,1.0,3.2,70.1,1.0
 2026-08-21,q1-lakeside,Race 08,HENRY BLAKE,4.0,4.01,5.0,1.3,70.0,7.0
@@ -15934,7 +15898,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-08-25,townsville,Race 04,POPULAR MONSTER,4.0,4.04,6.0,2.0,65.7,4.0
 2026-08-25,townsville,Race 06,ASSASSINO,7.0,3.84,1.0,2.3,69.4,1.0
 2026-08-25,townsville,Race 06,ASTON KINNIE,4.0,3.87,2.0,,67.6,2.0
-2026-08-25,townsville,Race 06,CANYA DYNAMITE,5.0,3.95,7.0,1.9,71.8,3.0
 2026-08-25,townsville,Race 06,CANYA SCARLET,8.0,3.9,4.0,2.7,68.5,7.0
 2026-08-25,townsville,Race 06,FEDERAL BLUE BOY,3.0,3.92,5.0,1.4,66.3,5.0
 2026-08-25,townsville,Race 06,SOUTHPAW MCGRAW,2.0,3.92,6.0,0.9,66.2,6.0
@@ -16146,12 +16109,10 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-08-27,q2-parklands,Race 01,SCUDERIA,3.0,3.89,2.0,1.9,70.5,1.0
 2026-08-27,q2-parklands,Race 02,EVIE SCARLETT,5.0,3.93,1.0,2.5,66.5,4.0
 2026-08-27,q2-parklands,Race 02,KITTY ANN,8.0,4.0,2.0,3.6,67.5,3.0
-2026-08-27,q2-parklands,Race 02,ROM BARO,1.0,4.06,4.0,1.0,66.5,2.0
 2026-08-27,q2-parklands,Race 02,SURREALIST,4.0,4.01,3.0,1.9,69.4,1.0
 2026-08-27,q2-parklands,Race 03,ARTHUR TANGO,2.0,4.31,4.0,1.2,67.2,3.0
 2026-08-27,q2-parklands,Race 03,GOLDSTAR PRADA,1.0,4.09,2.0,1.2,69.2,2.0
 2026-08-27,q2-parklands,Race 03,STARFIRE TEARS,6.0,3.91,1.0,2.3,68.9,1.0
-2026-08-27,q2-parklands,Race 03,STOWAWAY,4.0,4.16,3.0,1.7,67.5,4.0
 2026-08-27,q2-parklands,Race 04,BONNIE IS BOUJEE,7.0,3.86,1.0,3.4,68.2,4.0
 2026-08-27,q2-parklands,Race 04,FADE TO BLACK,8.0,3.9,3.0,4.2,69.2,1.0
 2026-08-27,q2-parklands,Race 04,HOCKING,1.0,3.94,5.0,0.7,69.4,5.0
@@ -16365,7 +16326,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-08-30,rockhampton,Race 01,WORD SMITH,2.0,4.06,7.0,1.0,66.6,6.0
 2026-08-30,rockhampton,Race 01,WOW SHE'S QUICK,6.0,4.0,6.0,2.3,66.2,7.0
 2026-08-30,rockhampton,Race 01,WOW'S GIRL,3.0,3.84,1.0,1.7,67.3,4.0
-2026-08-30,rockhampton,Race 02,BIT FANCY NANCY,2.0,3.84,4.0,1.0,66.6,5.0
 2026-08-30,rockhampton,Race 02,CANYA GOLD,1.0,3.73,1.0,1.2,66.7,1.0
 2026-08-30,rockhampton,Race 02,IMPACTFUL,8.0,3.95,6.0,4.5,67.7,6.0
 2026-08-30,rockhampton,Race 02,JACKPOT JUNIOR,4.0,3.78,2.0,2.3,65.4,2.0
@@ -16376,7 +16336,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-08-30,rockhampton,Race 03,ROY INTENTION,1.0,3.74,1.0,1.8,67.7,1.0
 2026-08-30,rockhampton,Race 03,SPEAKEASY,8.0,3.96,7.0,4.7,64.2,6.0
 2026-08-30,rockhampton,Race 03,STAND NEAR,6.0,3.84,4.0,3.6,65.4,4.0
-2026-08-30,rockhampton,Race 03,SUPER SPECIAL,7.0,3.85,5.0,4.2,65.8,3.0
 2026-08-30,rockhampton,Race 04,DARK END,6.0,3.88,4.0,2.4,68.1,3.0
 2026-08-30,rockhampton,Race 04,FIELDER,8.0,3.89,5.0,3.3,67.9,6.0
 2026-08-30,rockhampton,Race 04,HARA'S MAX,5.0,3.96,7.0,2.1,68.6,7.0
@@ -16516,7 +16475,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-09-01,q1-lakeside,Race 02,BABY REINDEER,4.0,3.93,1.0,1.6,69.7,6.0
 2026-09-01,q1-lakeside,Race 02,BIG GRIN,2.0,3.97,3.0,0.5,71.6,2.0
 2026-09-01,q1-lakeside,Race 02,JIMMY JAMS,1.0,3.95,2.0,-1.0,72.8,1.0
-2026-09-01,q1-lakeside,Race 02,PAW QUESTON,5.0,4.11,5.0,0.9,69.4,4.0
 2026-09-01,q1-lakeside,Race 03,HI CHARLIE,1.0,3.93,5.0,1.8,69.2,3.0
 2026-09-01,q1-lakeside,Race 03,RED HOT TWIST,5.0,4.0,8.0,3.6,67.8,6.0
 2026-09-01,q1-lakeside,Race 03,SHIAN RAIDER,8.0,3.89,4.0,4.4,68.3,4.0
@@ -16838,7 +16796,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-09-03,q2-parklands,Race 05,TWISTED TRUTH,7.0,3.96,6.0,3.6,69.6,4.0
 2026-09-03,q2-parklands,Race 06,BACKCREEK BUTCH,3.0,3.84,2.0,1.9,70.1,2.0
 2026-09-03,q2-parklands,Race 06,BENTLEY ADA,7.0,3.94,4.0,2.7,68.6,7.0
-2026-09-03,q2-parklands,Race 06,DALGETY,2.0,3.8,1.0,0.7,71.2,1.0
 2026-09-03,q2-parklands,Race 06,GRAMERCY BEAT,6.0,3.96,5.0,2.4,69.7,5.0
 2026-09-03,q2-parklands,Race 06,LET HIM LOOSE,8.0,3.98,6.0,3.1,68.7,6.0
 2026-09-03,q2-parklands,Race 06,NANGAR MYSTERY,1.0,3.9,3.0,0.7,70.3,4.0
@@ -16977,12 +16934,10 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-09-04,townsville,Race 07,SHE'S ALL FIRE,1.0,4.02,8.0,0.8,71.2,5.0
 2026-09-04,townsville,Race 07,SOUTHPAW MCGRAW,3.0,3.99,6.0,,68.2,8.0
 2026-09-04,townsville,Race 07,WYNDRA ALL SMOKE,5.0,3.76,1.0,1.8,68.6,3.0
-2026-09-04,townsville,Race 07,ZIPPING LIPA,8.0,3.9,4.0,,69.8,4.0
 2026-09-04,townsville,Race 08,ASSASSINO,4.0,3.89,8.0,1.5,69.7,5.0
 2026-09-04,townsville,Race 08,CANYA DYNAMITE,7.0,3.78,2.0,2.3,69.5,1.0
 2026-09-04,townsville,Race 08,FEDERAL SAKI,1.0,3.85,7.0,0.6,68.8,7.0
 2026-09-04,townsville,Race 08,PAW MATIC,5.0,3.8,3.0,1.8,69.7,3.0
-2026-09-04,townsville,Race 08,PENNY CALIDO,2.0,3.69,1.0,1.4,70.5,2.0
 2026-09-04,townsville,Race 08,SLIM NIKITA,3.0,3.82,4.0,,69.2,4.0
 2026-09-04,townsville,Race 08,VILLAIN OF MAGIC,6.0,3.84,6.0,,68.9,6.0
 2026-09-04,townsville,Race 09,CANYA HELLFIRE,1.0,3.9,6.0,0.6,69.8,4.0
@@ -17074,7 +17029,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-09-06,q2-parklands,Race 03,ROYAL GHOST,8.0,4.07,8.0,4.1,69.1,8.0
 2026-09-06,q2-parklands,Race 03,WEDGETAIL,6.0,3.87,1.0,3.2,70.9,1.0
 2026-09-06,q2-parklands,Race 04,EXPEDITE,5.0,3.91,3.0,1.8,71.0,1.0
-2026-09-06,q2-parklands,Race 04,FILL MY POCKETS,3.0,4.09,8.0,1.3,68.4,6.0
 2026-09-06,q2-parklands,Race 04,GOLDSTAR SAINT,6.0,3.86,1.0,2.3,70.6,2.0
 2026-09-06,q2-parklands,Race 04,NARINGAL BOY,7.0,4.01,5.0,2.9,62.9,8.0
 2026-09-06,q2-parklands,Race 05,BANDIT BAY,8.0,4.25,5.0,3.1,70.4,5.0
@@ -17102,7 +17056,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-09-06,q2-parklands,Race 09,VICTORY YACHT,5.0,3.93,3.0,3.0,68.8,3.0
 2026-09-06,q2-parklands,Race 10,AUSSIE SANDS,4.0,3.9,4.0,2.2,66.9,6.0
 2026-09-06,q2-parklands,Race 10,GOLDSTAR BECKS,2.0,4.17,7.0,0.7,67.5,5.0
-2026-09-06,q2-parklands,Race 10,OXLEY CHARM,7.0,3.96,6.0,3.4,68.1,3.0
 2026-09-06,q2-parklands,Race 10,SLEEK KARMA,3.0,3.81,1.0,1.3,67.5,7.0
 2026-09-06,q2-parklands,Race 10,TAYLA'S LASS,6.0,3.94,5.0,2.6,67.4,4.0
 2026-09-06,q2-parklands,Race 10,TRIPPER ART,1.0,3.83,2.0,0.6,68.6,1.0
@@ -17668,7 +17621,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-09-10,q2-parklands,Race 10,TWISTED TRUTH,3.0,3.94,4.0,1.9,68.2,3.0
 2026-09-10,q2-parklands,Race 10,WISHING STAR,6.0,3.86,1.0,2.9,69.6,2.0
 2026-09-10,q2-parklands,Race 10,ZIPPING KIMELI,4.0,3.94,5.0,2.4,69.0,7.0
-2026-09-10,q2-parklands,Race 11,GOLDSTAR SANDLER,1.0,4.05,4.0,1.6,69.3,4.0
 2026-09-10,q2-parklands,Race 11,NANGAR ROOKIE,2.0,3.87,1.0,1.7,71.1,3.0
 2026-09-10,q2-parklands,Race 11,OLIVER GO,3.0,3.92,3.0,2.1,69.5,1.0
 2026-09-10,q2-parklands,Race 11,ZIPPING ALCARAZ,6.0,3.92,2.0,2.7,69.5,2.0
@@ -17763,7 +17715,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-09-11,townsville,Race 01,THUNDERLASH,5.0,3.77,1.0,2.7,71.0,1.0
 2026-09-11,townsville,Race 02,BLAZING STARLINE,4.0,4.08,8.0,1.8,70.1,8.0
 2026-09-11,townsville,Race 02,CANYA BREAK EVEN,1.0,3.91,1.0,1.1,73.1,1.0
-2026-09-11,townsville,Race 02,CANYA ECLIPSE,5.0,4.03,5.0,2.2,72.2,2.0
 2026-09-11,townsville,Race 02,COCOA EXPRESS,8.0,4.05,6.0,3.6,72.0,3.0
 2026-09-11,townsville,Race 02,DIAGNOSTIC,3.0,3.96,2.0,1.7,70.5,4.0
 2026-09-11,townsville,Race 02,HARA'S BERRY,2.0,4.06,7.0,1.0,69.0,7.0
@@ -17914,7 +17865,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-09-13,q2-parklands,Race 04,BURNT MARU,1.0,3.89,2.0,1.0,68.2,5.0
 2026-09-13,q2-parklands,Race 04,SCUDERIA,6.0,3.99,5.0,3.4,69.0,4.0
 2026-09-13,q2-parklands,Race 05,AERATION,6.0,3.96,6.0,2.7,69.4,6.0
-2026-09-13,q2-parklands,Race 05,ETHAN'S BROTHER,7.0,4.0,7.0,3.3,67.9,4.0
 2026-09-13,q2-parklands,Race 05,EXPEDITE,3.0,3.88,3.0,1.7,69.2,1.0
 2026-09-13,q2-parklands,Race 05,GO WILD BLUE,2.0,3.87,1.0,0.6,69.9,3.0
 2026-09-13,q2-parklands,Race 05,GOLDSTAR SAINT,4.0,3.94,5.0,2.2,69.0,7.0
@@ -18568,7 +18518,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-09-18,q1-lakeside,Race 06,BIG BANG,1.0,4.11,7.0,-0.5,67.6,4.0
 2026-09-18,q1-lakeside,Race 06,CRAVEN,3.0,3.97,2.0,1.3,69.1,1.0
 2026-09-18,q1-lakeside,Race 06,FRONT MAN,5.0,4.02,5.0,3.1,67.2,6.0
-2026-09-18,q1-lakeside,Race 06,GOLDSTAR EASTON,6.0,3.95,1.0,3.0,67.7,2.0
 2026-09-18,q1-lakeside,Race 06,MAILMAN'S COMING,2.0,4.02,6.0,0.7,66.8,7.0
 2026-09-18,q1-lakeside,Race 06,SPANISH LEGEND,4.0,4.01,4.0,2.4,68.0,5.0
 2026-09-18,q1-lakeside,Race 06,SPRING RORY,8.0,4.0,3.0,3.8,68.9,3.0
@@ -18690,7 +18639,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-09-19,q1-lakeside,Race 01,JANE'S FURY,6.0,3.97,2.0,0.0,70.7,4.0
 2026-09-19,q1-lakeside,Race 01,PAW QUESTON,1.0,4.15,7.0,-1.6,70.0,7.0
 2026-09-19,q1-lakeside,Race 01,PROFESSOR PEARL,3.0,4.02,5.0,-0.5,70.5,6.0
-2026-09-19,q1-lakeside,Race 01,RUBY MAC,7.0,3.97,1.0,2.1,70.7,2.0
 2026-09-19,q1-lakeside,Race 02,BIONIC HOPE,3.0,3.91,1.0,-0.2,73.3,3.0
 2026-09-19,q1-lakeside,Race 02,BUILD IT BOB,2.0,4.02,3.0,-1.1,70.2,7.0
 2026-09-19,q1-lakeside,Race 02,CANYA LET LOOSE,6.0,4.16,8.0,1.9,72.0,5.0
@@ -18795,7 +18743,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-09-20,q2-parklands,Race 04,OUR GIRL ANNA,7.0,4.19,5.0,2.9,68.4,7.0
 2026-09-20,q2-parklands,Race 04,POZZI TONOZZI,6.0,4.27,7.0,2.5,70.3,6.0
 2026-09-20,q2-parklands,Race 04,RYEBUCK BANJO,8.0,4.22,6.0,3.3,69.6,1.0
-2026-09-20,q2-parklands,Race 04,SCARBOROUGH PEST,2.0,4.03,2.0,2.1,69.0,5.0
 2026-09-20,q2-parklands,Race 04,SHE PICKED IT,3.0,4.06,3.0,1.8,71.7,2.0
 2026-09-20,q2-parklands,Race 04,SUNSET DREAM,1.0,3.98,1.0,1.3,69.6,3.0
 2026-09-20,q2-parklands,Race 05,GOLDSTAR BECKS,6.0,4.08,7.0,3.1,66.8,6.0
@@ -18831,12 +18778,10 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-09-20,q2-parklands,Race 09,BENTLEY ADA,6.0,3.99,7.0,2.3,67.4,6.0
 2026-09-20,q2-parklands,Race 09,BIONIC BILL,4.0,3.85,1.0,2.6,71.8,1.0
 2026-09-20,q2-parklands,Race 09,BURNT MARU,3.0,3.89,3.0,1.8,66.5,7.0
-2026-09-20,q2-parklands,Race 09,MISTY RICO,2.0,3.9,4.0,1.4,68.6,2.0
 2026-09-20,q2-parklands,Race 09,OUCH MY FINGER,5.0,3.9,5.0,3.1,67.5,5.0
 2026-09-20,q2-parklands,Race 10,BEST SUMMER,3.0,4.04,7.0,1.1,70.0,3.0
 2026-09-20,q2-parklands,Race 10,EXPEDITE,1.0,3.89,1.0,0.6,70.1,2.0
 2026-09-20,q2-parklands,Race 10,EXTREME MALT,7.0,4.03,6.0,2.9,69.5,8.0
-2026-09-20,q2-parklands,Race 10,GOLDSTAR SID,2.0,4.02,5.0,0.7,70.2,5.0
 2026-09-20,q2-parklands,Race 10,HARA'S TYRION,6.0,3.95,4.0,2.3,70.3,1.0
 2026-09-20,q2-parklands,Race 10,TO XIBALBA,8.0,3.91,3.0,3.2,69.4,4.0
 2026-09-20,q2-parklands,Race 10,VITESSE ETOILE,5.0,4.07,8.0,1.8,67.5,7.0
@@ -19618,14 +19563,11 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-09-26,q1-lakeside,Race 06,SHAMROCK HAYZE,3.0,3.94,3.0,1.2,72.4,3.0
 2026-09-26,q1-lakeside,Race 06,VALIDATE,8.0,4.01,4.0,2.3,73.1,2.0
 2026-09-26,q1-lakeside,Race 06,WILDASH JANE,2.0,3.9,2.0,0.0,73.5,1.0
-2026-09-26,q1-lakeside,Race 07,BARTLETT,1.0,3.92,3.0,1.6,72.3,1.0
 2026-09-26,q1-lakeside,Race 07,CANYA HELLFIRE,4.0,4.07,7.0,2.5,70.2,7.0
-2026-09-26,q1-lakeside,Race 07,CHARLESTOWN,6.0,3.96,4.0,3.0,72.6,5.0
 2026-09-26,q1-lakeside,Race 07,CRYSTAL DAYS,7.0,3.86,2.0,3.3,74.0,2.0
 2026-09-26,q1-lakeside,Race 07,FOX ON FIRE,8.0,4.0,6.0,4.5,71.0,6.0
 2026-09-26,q1-lakeside,Race 07,HIGHWAY PRINCESS,2.0,3.85,1.0,2.1,73.1,4.0
 2026-09-26,q1-lakeside,Race 07,TWISTED TRUTH,3.0,3.97,5.0,2.5,72.4,3.0
-2026-09-26,q1-lakeside,Race 08,CLASSY HUNTER,4.0,3.96,5.0,2.6,72.5,8.0
 2026-09-26,q1-lakeside,Race 08,DALGETY,2.0,3.98,6.0,1.7,73.3,5.0
 2026-09-26,q1-lakeside,Race 08,FADE TO BLACK,5.0,3.98,7.0,2.8,72.1,6.0
 2026-09-26,q1-lakeside,Race 08,GOLDEN ART,7.0,3.98,8.0,3.8,70.7,7.0
@@ -19942,7 +19884,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-09-29,q1-lakeside,Race 08,GORDON KEEPING,1.0,3.96,4.0,1.4,72.7,2.0
 2026-09-29,q1-lakeside,Race 08,MARGARET'S ANGEL,5.0,3.95,3.0,3.1,70.5,7.0
 2026-09-29,q1-lakeside,Race 08,OUTPLAYED,2.0,3.84,1.0,2.2,73.1,1.0
-2026-09-29,q1-lakeside,Race 08,RUN THE GAUNTLET,3.0,4.1,8.0,1.9,72.6,3.0
 2026-09-29,q1-lakeside,Race 08,SPRING FOCUS,4.0,4.02,7.0,2.3,71.1,4.0
 2026-09-29,q1-lakeside,Race 08,VITESSE ETOILE,6.0,3.92,2.0,3.3,70.7,5.0
 2026-09-29,q1-lakeside,Race 09,BAREFOOT RAVEN,7.0,3.94,2.0,2.3,71.5,5.0
@@ -20331,7 +20272,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-10-01,q2-parklands,Race 06,ZIPPING ALCARAZ,8.0,3.91,6.0,3.2,68.5,7.0
 2026-10-01,q2-parklands,Race 07,CHARLESTOWN,3.0,4.1,4.0,1.4,70.8,3.0
 2026-10-01,q2-parklands,Race 07,DAINTREE CHIEF,6.0,4.17,7.0,2.5,69.7,8.0
-2026-10-01,q2-parklands,Race 07,GONZO,7.0,4.0,2.0,2.0,71.3,2.0
 2026-10-01,q2-parklands,Race 07,NANGAR POLLY,5.0,4.14,6.0,2.1,70.2,6.0
 2026-10-01,q2-parklands,Race 07,OLIVER GO,8.0,4.08,3.0,2.8,70.7,5.0
 2026-10-01,q2-parklands,Race 07,SHE'S MAYHEM,4.0,4.19,8.0,1.8,70.5,4.0
@@ -20349,7 +20289,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-10-01,q2-parklands,Race 09,FEDERAL EMERAN,5.0,3.86,3.0,3.0,68.3,4.0
 2026-10-01,q2-parklands,Race 09,FIVE BIRDIES,6.0,3.93,7.0,3.1,68.8,7.0
 2026-10-01,q2-parklands,Race 09,IMPERIAL AUDREY,8.0,3.96,8.0,3.9,68.4,1.0
-2026-10-01,q2-parklands,Race 09,MEMORIES OF ROSE,2.0,3.78,1.0,1.6,69.5,3.0
 2026-10-01,q2-parklands,Race 09,OBLIGING BILL,3.0,3.93,5.0,1.1,68.7,5.0
 2026-10-01,q2-parklands,Race 09,SIMULATE,7.0,3.93,6.0,3.5,68.0,8.0
 2026-10-01,q2-parklands,Race 09,SWEET LADETTE,4.0,3.85,2.0,2.2,69.2,2.0
@@ -20639,7 +20578,6 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-10-05,q-straight,Race 05,ALES AND NAILS,4.0,3.98,4.0,7.9,72.2,5.0
 2026-10-05,q-straight,Race 05,BOSS BANDIT,3.0,4.04,8.0,7.5,72.6,4.0
 2026-10-05,q-straight,Race 05,CAKE IS YUMMY,2.0,3.97,3.0,,73.0,3.0
-2026-10-05,q-straight,Race 05,CANYA FLAVOUR,1.0,4.03,7.0,5.8,72.9,2.0
 2026-10-05,q-straight,Race 05,CYCLONE RANGER,8.0,4.01,6.0,,72.3,6.0
 2026-10-05,q-straight,Race 05,GOLDSTAR HECTOR,6.0,3.99,5.0,8.6,71.6,8.0
 2026-10-05,q-straight,Race 05,TUTA SUN,7.0,3.89,1.0,9.6,73.7,1.0
@@ -27779,3 +27717,92 @@ date,track,race,greyhound,box,split_50m_sec,position_50m,rail_distance_50m_m,top
 2026-12-04,townsville,Race 12,SWING SHIFT,7.0,4.26,8.0,3.4,64.1,6.0
 2026-12-04,townsville,Race 12,TOBIAS IVY,8.0,4.01,6.0,3.6,68.4,8.0
 2026-12-04,townsville,Race 12,VERRUCKT,2.0,3.93,2.0,1.3,70.3,7.0
+2026-12-05,q2-parklands,Race 01,CAOILAINN,6.0,3.94,6.0,2.0,67.4,7.0
+2026-12-05,q2-parklands,Race 01,PAW QUESTON,2.0,4.13,7.0,0.6,68.0,6.0
+2026-12-05,q2-parklands,Race 01,RUBY MAC,8.0,3.86,3.0,3.3,67.6,3.0
+2026-12-05,q2-parklands,Race 01,SERGEANT,4.0,3.8,1.0,1.2,71.3,4.0
+2026-12-05,q2-parklands,Race 01,SOLANGE,1.0,3.86,2.0,0.4,69.0,2.0
+2026-12-05,q2-parklands,Race 01,TANK SURE CAN,7.0,3.9,4.0,2.5,67.6,5.0
+2026-12-05,q2-parklands,Race 01,TIME MATTERS,3.0,3.93,5.0,1.0,69.4,1.0
+2026-12-05,q2-parklands,Race 02,BARTLETT,5.0,4.13,6.0,2.4,68.2,6.0
+2026-12-05,q2-parklands,Race 02,FOX ON FIRE,4.0,4.03,3.0,2.1,68.2,2.0
+2026-12-05,q2-parklands,Race 02,ONE RACKET,2.0,4.06,5.0,1.6,69.5,1.0
+2026-12-05,q2-parklands,Race 02,SCARBOROUGH PEST,7.0,4.03,2.0,3.8,68.0,4.0
+2026-12-05,q2-parklands,Race 02,TRUMPET TEARS,1.0,3.91,1.0,1.1,67.4,5.0
+2026-12-05,q2-parklands,Race 02,ZIPPING DESIRE,8.0,4.05,4.0,4.1,68.1,3.0
+2026-12-05,q2-parklands,Race 03,CHARLESTOWN,8.0,4.05,4.0,3.3,69.1,2.0
+2026-12-05,q2-parklands,Race 03,GONZO,3.0,4.02,3.0,1.7,68.9,4.0
+2026-12-05,q2-parklands,Race 03,ROM BARO,2.0,4.1,5.0,1.3,67.2,3.0
+2026-12-05,q2-parklands,Race 03,SHE'S MAYHEM,1.0,4.0,2.0,0.5,69.5,1.0
+2026-12-05,q2-parklands,Race 03,STOWAWAY,6.0,4.22,7.0,1.9,66.7,7.0
+2026-12-05,q2-parklands,Race 03,URANA SPACE,4.0,4.13,6.0,1.8,66.2,5.0
+2026-12-05,q2-parklands,Race 03,WHY SHOULD SHE,7.0,3.99,1.0,2.5,67.3,6.0
+2026-12-05,q2-parklands,Race 04,ASTON BARBIE,3.0,3.86,2.0,1.9,70.7,4.0
+2026-12-05,q2-parklands,Race 04,ETHAN'S BROTHER,7.0,4.06,8.0,3.9,68.9,2.0
+2026-12-05,q2-parklands,Race 04,FLAMING BLOSSOM,2.0,4.0,6.0,1.5,66.3,6.0
+2026-12-05,q2-parklands,Race 04,GOLDSTAR SID,4.0,4.04,7.0,2.6,66.9,8.0
+2026-12-05,q2-parklands,Race 04,MORE AIRFLOW,5.0,3.82,1.0,3.6,70.2,3.0
+2026-12-05,q2-parklands,Race 04,PILTON VIEW,1.0,3.97,5.0,1.1,69.0,1.0
+2026-12-05,q2-parklands,Race 04,SUPER SPECIAL,6.0,3.96,4.0,3.8,67.3,7.0
+2026-12-05,q2-parklands,Race 04,UNACCEPTABLE NIK,8.0,3.96,3.0,4.3,68.9,5.0
+2026-12-05,q2-parklands,Race 05,BURNSIDE BOOKIE,5.0,4.08,7.0,3.3,69.1,8.0
+2026-12-05,q2-parklands,Race 05,FILL MY POCKETS,7.0,3.87,2.0,3.3,67.4,5.0
+2026-12-05,q2-parklands,Race 05,GOLDSTAR SANDLER,4.0,4.04,6.0,2.3,68.3,3.0
+2026-12-05,q2-parklands,Race 05,HELLO PECK,2.0,3.84,1.0,1.2,71.7,1.0
+2026-12-05,q2-parklands,Race 05,LIVING LEGEND,8.0,4.09,8.0,3.9,68.4,7.0
+2026-12-05,q2-parklands,Race 05,RIO RAGNAR,3.0,3.87,3.0,2.5,70.3,4.0
+2026-12-05,q2-parklands,Race 05,WYNDRA ALL SMOKE,6.0,3.95,5.0,3.1,68.2,6.0
+2026-12-05,q2-parklands,Race 05,ZIPPING NARWHAL,1.0,3.94,4.0,0.4,70.2,2.0
+2026-12-05,q2-parklands,Race 06,ADOBE VIDEL,1.0,4.06,5.0,0.9,69.6,7.0
+2026-12-05,q2-parklands,Race 06,BACKCREEK BENNY,3.0,4.1,6.0,1.6,71.7,2.0
+2026-12-05,q2-parklands,Race 06,CLASSY HUNTER,7.0,4.04,3.0,3.1,71.1,6.0
+2026-12-05,q2-parklands,Race 06,GRAMERCY GARRY,2.0,3.98,1.0,1.3,73.2,3.0
+2026-12-05,q2-parklands,Race 06,HOOKED ON DOLLY,4.0,4.02,2.0,1.9,71.8,5.0
+2026-12-05,q2-parklands,Race 06,NANGAR POLLY,5.0,4.05,4.0,2.4,69.8,8.0
+2026-12-05,q2-parklands,Race 06,RUN THE GAUNTLET,6.0,4.11,7.0,2.6,72.2,1.0
+2026-12-05,q2-parklands,Race 06,SURREALIST,8.0,4.11,8.0,3.3,70.6,4.0
+2026-12-05,q2-parklands,Race 07,BURRINGBAR REBEL,4.0,3.93,5.0,,69.6,3.0
+2026-12-05,q2-parklands,Race 07,MISTY RICO,1.0,3.89,2.0,1.2,67.2,5.0
+2026-12-05,q2-parklands,Race 07,OXLEY CHARM,3.0,3.86,1.0,1.9,67.7,6.0
+2026-12-05,q2-parklands,Race 07,PENNY CALIDO,2.0,3.91,3.0,1.6,69.2,1.0
+2026-12-05,q2-parklands,Race 07,RITZA RINGER,6.0,4.24,8.0,1.4,68.9,7.0
+2026-12-05,q2-parklands,Race 07,SUPER LEAGUE,7.0,3.97,7.0,3.5,70.0,8.0
+2026-12-05,q2-parklands,Race 07,YUKI,8.0,3.94,6.0,4.2,68.5,4.0
+2026-12-05,q2-parklands,Race 07,ZIPPING LIPA,5.0,3.92,4.0,3.0,70.1,2.0
+2026-12-05,q2-parklands,Race 08,CANYA DYNAMITE,1.0,3.9,4.0,1.1,68.0,6.0
+2026-12-05,q2-parklands,Race 08,DALGETY,3.0,3.99,7.0,1.1,69.4,5.0
+2026-12-05,q2-parklands,Race 08,DAYSEA'S RORY,8.0,3.92,5.0,3.3,68.3,4.0
+2026-12-05,q2-parklands,Race 08,IDEA'S GIRL,2.0,3.89,3.0,1.6,68.8,3.0
+2026-12-05,q2-parklands,Race 08,SWEETEST OF ALL,6.0,3.79,1.0,2.0,70.7,1.0
+2026-12-05,q2-parklands,Race 08,ZIPPING KRAVITZ,4.0,3.89,2.0,2.1,70.8,2.0
+2026-12-05,q2-parklands,Race 08,ZIPPING LEE,7.0,3.92,6.0,3.0,68.7,7.0
+2026-12-05,q2-parklands,Race 09,ASTON SWING,5.0,3.99,7.0,2.3,69.9,8.0
+2026-12-05,q2-parklands,Race 09,BRAY'S ACE,3.0,3.97,5.0,1.1,68.1,3.0
+2026-12-05,q2-parklands,Race 09,COOLHAND CHLOE,6.0,4.08,8.0,2.8,67.9,6.0
+2026-12-05,q2-parklands,Race 09,FEDERAL FELIX,1.0,3.87,2.0,0.7,68.5,2.0
+2026-12-05,q2-parklands,Race 09,GOT A TIGER,7.0,3.89,4.0,2.2,69.4,5.0
+2026-12-05,q2-parklands,Race 09,HARA'S LOKI,4.0,3.98,6.0,1.5,68.1,4.0
+2026-12-05,q2-parklands,Race 09,OLIVER STUBBY,2.0,3.82,1.0,1.1,71.3,1.0
+2026-12-05,q2-parklands,Race 09,POWER UP,8.0,3.88,3.0,3.1,67.3,7.0
+2026-12-05,q2-parklands,Race 10,BANANA LECLERC,6.0,3.85,2.0,,70.5,1.0
+2026-12-05,q2-parklands,Race 10,BIT FANCY NANCY,5.0,3.93,4.0,2.8,69.2,6.0
+2026-12-05,q2-parklands,Race 10,CANYA FLAVOUR,1.0,3.95,6.0,0.5,67.7,5.0
+2026-12-05,q2-parklands,Race 10,GROOT'S GALAXY,7.0,3.91,3.0,3.6,69.1,3.0
+2026-12-05,q2-parklands,Race 10,JUST AN ANOMALY,4.0,4.01,8.0,,67.6,8.0
+2026-12-05,q2-parklands,Race 10,OLIVER HALF,3.0,3.82,1.0,2.3,70.3,2.0
+2026-12-05,q2-parklands,Race 10,ROCKABYE BABY,2.0,3.98,7.0,1.3,66.9,7.0
+2026-12-05,q2-parklands,Race 10,RUBY SLIPPER,8.0,3.93,5.0,4.5,67.8,4.0
+2026-12-05,q2-parklands,Race 11,CANYA ECLIPSE,8.0,3.97,5.0,3.8,68.0,6.0
+2026-12-05,q2-parklands,Race 11,COUNTRY FORM,5.0,3.94,4.0,3.0,71.0,2.0
+2026-12-05,q2-parklands,Race 11,FAST AS FLETCH,6.0,4.01,6.0,3.3,67.7,4.0
+2026-12-05,q2-parklands,Race 11,FAST FELIX,4.0,3.89,2.0,2.5,72.0,3.0
+2026-12-05,q2-parklands,Race 11,GOLDSTAR EASTON,7.0,4.01,7.0,3.4,67.9,7.0
+2026-12-05,q2-parklands,Race 11,PAID IN GLORY,2.0,3.84,1.0,0.6,68.1,1.0
+2026-12-05,q2-parklands,Race 11,PAW GAMMA,3.0,3.93,3.0,1.9,68.7,5.0
+2026-12-05,q2-parklands,Race 12,BARDWELL,6.0,3.92,5.0,3.8,67.1,7.0
+2026-12-05,q2-parklands,Race 12,DAYSEA'S CHIEF,3.0,4.02,7.0,1.5,66.5,6.0
+2026-12-05,q2-parklands,Race 12,IMPERIAL CHOP,7.0,3.98,6.0,3.9,68.9,2.0
+2026-12-05,q2-parklands,Race 12,INTEGRITY LARI,4.0,3.91,3.0,2.0,69.6,4.0
+2026-12-05,q2-parklands,Race 12,MEMORIES OF ROSE,1.0,3.92,4.0,0.7,67.9,5.0
+2026-12-05,q2-parklands,Race 12,SIMULATE,5.0,3.88,2.0,2.5,69.4,1.0
+2026-12-05,q2-parklands,Race 12,SWEET LADETTE,2.0,3.88,1.0,1.1,68.9,3.0
