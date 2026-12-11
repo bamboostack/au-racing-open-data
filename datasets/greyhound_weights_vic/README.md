@@ -3,11 +3,11 @@
 Race-day weigh-in weights, to 0.1 kg, for Victorian greyhound racing.
 
 <!-- AUTOSTATS:BEGIN -->
-**38,482 weigh-ins** · 3,555 greyhounds · 90 race day(s) · 2026-09-12 → 2026-12-10
+**39,023 weigh-ins** · 3,569 greyhounds · 91 race day(s) · 2026-09-12 → 2026-12-11
 
 > This dataset grows forward only — the source page is overwritten daily, so every day collected is a day that would otherwise have been lost.
 
-_Last rebuilt 2026-12-10._
+_Last rebuilt 2026-12-11._
 <!-- AUTOSTATS:END -->
 
 ## Why this archive exists at all
