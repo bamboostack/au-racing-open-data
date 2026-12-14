@@ -22,14 +22,14 @@ from a source that forbids republication — see
 > Full terms: **[DISCLAIMER.md](DISCLAIMER.md)**.
 
 <!-- AUTOSTATS:BEGIN -->
-**418,258 rows across 199 venues, 3,872 greyhounds and 263,952 venue-days of weather** — 29.3 MB of CSV, rebuilt 2026-12-13.
+**418,913 rows across 199 venues, 3,873 greyhounds and 264,056 venue-days of weather** — 29.4 MB of CSV, rebuilt 2026-12-14.
 
 | Dataset | Rows | Coverage |
 |---|---|---|
 | Track geometry | 199 venues, 880 sourced values | 125 club/body-confirmed |
-| Greyhound sectionals (QLD) | 28,054 runs | 2025-10-01 → 2026-12-11 |
-| Greyhound weights (VIC) | 39,902 weigh-ins | 93 race day(s), forward-only |
-| Track weather | 263,952 venue-days | 2020-01-01 → 2026-12-12 |
+| Greyhound sectionals (QLD) | 28,068 runs | 2025-10-01 → 2026-12-12 |
+| Greyhound weights (VIC) | 40,439 weigh-ins | 94 race day(s), forward-only |
+| Track weather | 264,056 venue-days | 2020-01-01 → 2026-12-13 |
 | Harness sectionals (VIC) | 85,106 runner-rows | 9,552 races, 24 venues |
 <!-- AUTOSTATS:END -->
 
