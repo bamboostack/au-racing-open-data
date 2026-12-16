@@ -9,9 +9,9 @@ bulk — it otherwise exists only in per-meeting PDFs, or as a commercial
 bulk feed from the timing vendor.
 
 <!-- AUTOSTATS:BEGIN -->
-**85,243 runner-rows** · 9,569 races · 24 venues · 2024-01-24 → 2026-12-14 · 3 yearly files
+**85,312 runner-rows** · 9,577 races · 24 venues · 2024-01-24 → 2026-12-15 · 3 yearly files
 
-_Last rebuilt 2026-12-15._
+_Last rebuilt 2026-12-16._
 <!-- AUTOSTATS:END -->
 
 ## Why this exists
