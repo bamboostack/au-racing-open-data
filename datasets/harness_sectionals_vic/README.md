@@ -11,7 +11,7 @@ bulk feed from the timing vendor.
 <!-- AUTOSTATS:BEGIN -->
 **85,782 runner-rows** · 9,632 races · 24 venues · 2024-01-24 → 2026-12-21 · 3 yearly files
 
-_Last rebuilt 2026-12-22._
+_Last rebuilt 2026-12-23._
 <!-- AUTOSTATS:END -->
 
 ## Why this exists
