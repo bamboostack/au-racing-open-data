@@ -5,9 +5,9 @@ time, the dog's position at that point, **how far off the rail it was running**,
 and its top speed for the run.
 
 <!-- AUTOSTATS:BEGIN -->
-**28,417 runs** · 3,894 greyhounds · 5 venues · 2025-10-01 → 2026-12-21
+**28,467 runs** · 3,898 greyhounds · 5 venues · 2025-10-01 → 2026-12-22
 
-_Last rebuilt 2026-12-23._
+_Last rebuilt 2026-12-24._
 <!-- AUTOSTATS:END -->
 
 ## Why it matters
