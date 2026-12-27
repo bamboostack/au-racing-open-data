@@ -7,7 +7,7 @@ and its top speed for the run.
 <!-- AUTOSTATS:BEGIN -->
 **28,573 runs** · 3,913 greyhounds · 5 venues · 2025-10-01 → 2026-12-24
 
-_Last rebuilt 2026-12-26._
+_Last rebuilt 2026-12-27._
 <!-- AUTOSTATS:END -->
 
 ## Why it matters
