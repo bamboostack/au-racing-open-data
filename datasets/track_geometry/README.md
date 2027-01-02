@@ -23,7 +23,7 @@ it.
 
 Plus **42 GRV first-split distances** across 13 Victorian greyhound venues, and 126 venues with OpenStreetMap-derived geometry (separately licensed).
 
-_Last rebuilt 2027-01-01._
+_Last rebuilt 2027-01-02._
 <!-- AUTOSTATS:END -->
 
 ## Why this is unusual
